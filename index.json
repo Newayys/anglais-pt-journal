@@ -13,7 +13,29 @@
    ],
    "audio": "days/2026-12-21/journal.mp3",
    "data": "days/2026-12-21/day.json",
-   "duration": 279
+   "duration": 279,
+   "words": [
+    "days/2026-12-21/words/v_804a800e158f.mp3",
+    "days/2026-12-21/words/v_6def0788dd76.mp3",
+    "days/2026-12-21/words/v_80b132ff3f80.mp3",
+    "days/2026-12-21/words/v_21db0f9bd7a7.mp3",
+    "days/2026-12-21/words/v_deaad66b6463.mp3",
+    "days/2026-12-21/words/v_cb2ca60761cc.mp3",
+    "days/2026-12-21/words/v_a9e1fcd72b9f.mp3",
+    "days/2026-12-21/words/v_6e7308b2bc97.mp3",
+    "days/2026-12-21/words/v_8c9ecf1bb80c.mp3",
+    "days/2026-12-21/words/v_48a7b8889e15.mp3",
+    "days/2026-12-21/words/v_ab520876264c.mp3",
+    "days/2026-12-21/words/v_33346577696a.mp3",
+    "days/2026-12-21/words/v_35c9426d03a9.mp3",
+    "days/2026-12-21/words/v_684f69a59d87.mp3",
+    "days/2026-12-21/words/v_558f12f5ce0e.mp3",
+    "days/2026-12-21/words/v_c68c390b92bc.mp3",
+    "days/2026-12-21/words/v_ec98d5c660bb.mp3",
+    "days/2026-12-21/words/v_8644de1ed43c.mp3",
+    "days/2026-12-21/words/v_2e0df59ff5e0.mp3",
+    "days/2026-12-21/words/v_5e3da76c83a7.mp3"
+   ]
   }
  ]
 }
