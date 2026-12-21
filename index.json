@@ -1,0 +1,19 @@
+{
+ "updated": "2026-12-21",
+ "days": [
+  {
+   "date": "2026-12-21",
+   "title": "French anger, new reactors, and AI at work",
+   "themes": [
+    "societe",
+    "climat",
+    "tech",
+    "usa",
+    "uk"
+   ],
+   "audio": "days/2026-12-21/journal.mp3",
+   "data": "days/2026-12-21/day.json",
+   "duration": 279
+  }
+ ]
+}
