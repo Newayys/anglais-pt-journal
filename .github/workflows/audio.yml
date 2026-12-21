@@ -2,7 +2,7 @@ name: Audio du journal
 on:
   push:
     branches: [main]
-    paths: ["days/**/day.json"]
+    paths: ["days/**/day.json", "scripts/**"]
   workflow_dispatch:
 permissions:
   contents: write
