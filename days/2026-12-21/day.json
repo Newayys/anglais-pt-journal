@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-21",
+ "title": "French anger, new reactors, and AI at work",
+ "intro": "Good morning, and welcome to your English news briefing for Monday the twenty-first of December. Five stories today: protests in France, a nuclear revival, artificial intelligence at work, a lawsuit against OpenAI, and migration in the United Kingdom.",
+ "outro": "That's all for today. Pick one story, and try to explain it out loud in one minute, without looking at the text. Have a good day.",
+ "items": [
+  {
+   "id": "2026-12-21-1",
+   "theme": "societe",
+   "title": "France braces for a 'People's Christmas' of protest",
+   "text": "On Saturday the nineteenth of December, around seventy thousand police officers and gendarmes were deployed across France for a day of protest over the cost of living. The movement, led by the yellow vests, called it the People's Christmas.\n\nAccording to the Interior Ministry, about seventy-three thousand people marched nationwide, including five and a half thousand in Paris. Several cities banned demonstrations in their centres. In Paris, a march between Republique and Nation was not allowed, and in Marseille all demonstrations were banned until Monday. By the late afternoon, police had made three hundred and seventy provisional arrests.\n\nOne student activist summed up the anger: with a minimum wage of around fourteen hundred euros, she said, many families simply cannot afford Christmas. The question now is whether the government can answer that frustration with more than police.",
+   "sources": [["Connexion France, 19 Dec 2026", "https://www.connexionfrance.com/news/france-december-19-protests-73000-take-to-streets-amid-70000-police-deployment/836881"], ["Euronews, 19 Dec 2026", "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon"]],
+   "vocab": [{"en": "the cost of living", "fr": "le coût de la vie"}, {"en": "to deploy", "fr": "déployer"}, {"en": "to ban a demonstration", "fr": "interdire une manifestation"}, {"en": "an arrest", "fr": "une interpellation"}],
+   "quiz": {"q": "How many police officers were deployed across France?", "options": ["About 7,000", "About 70,000", "About 370,000"], "answer": 1},
+   "react": "Can banning protests calm social anger, or does it make it worse?"
+  },
+  {
+   "id": "2026-12-21-2",
+   "theme": "climat",
+   "title": "Macron bets on eight more nuclear reactors",
+   "text": "Emmanuel Macron has announced plans to build eight additional nuclear reactors in France, calling it the largest energy project of the century. They would come on top of six reactors that are already planned, which the Financial Times describes as Europe's biggest atomic revival.\n\nNuclear power already provides around seventy per cent of France's electricity. Supporters say it is the fastest way to cut carbon emissions while keeping the lights on.\n\nBut there is a catch. French power plants rely heavily on river water to cool their reactors, and as summers get hotter and rivers get lower, that could become a serious problem. In other words, climate change itself may test the solution designed to fight it.",
+   "sources": [["Carbon Brief, 9 Dec 2026 (Le Monde, FT, Reuters, Al Jazeera)", "https://www.carbonbrief.org/daily-briefing-frances-new-nukes-new-zealands-unlawful-climate-plan-us-solar-milestone"]],
+   "vocab": [{"en": "a nuclear reactor", "fr": "un réacteur nucléaire"}, {"en": "a revival", "fr": "une renaissance, un retour"}, {"en": "to cool", "fr": "refroidir"}, {"en": "there is a catch", "fr": "il y a un hic"}],
+   "quiz": {"q": "What could limit the new reactors, according to Reuters?", "options": ["A lack of uranium", "River water for cooling", "Public opinion"], "answer": 1},
+   "react": "Is nuclear power a green energy? Give one argument for and one against."
+  },
+  {
+   "id": "2026-12-21-3",
+   "theme": "tech",
+   "title": "Brussels wants a human to decide who gets fired",
+   "text": "The European Commission is preparing a law called the Quality Jobs Act, according to a draft leaked to Euronews. Its key idea is simple: an algorithm should never be allowed to fire someone. Any decision to end a worker's contract would have to be taken by a human being.\n\nThe draft would also let workers challenge performance reviews produced by artificial intelligence, and it would oblige public employers to consult their staff before introducing so-called algorithmic management.\n\nThis is only a proposal, and it still needs the approval of the European Parliament and member states. But it shows a clear trend: after regulating AI products with the AI Act, Europe is now turning to the way AI is used at work.",
+   "sources": [["Privacy 108, Dec 2026 (Euronews, 9 Dec 2026)", "https://privacy108.com.au/insights/ai-news-in-case-you-missed-it-december-2026/"]],
+   "vocab": [{"en": "a leaked draft", "fr": "un projet qui a fuité"}, {"en": "to fire someone", "fr": "licencier quelqu'un"}, {"en": "a performance review", "fr": "une évaluation professionnelle"}, {"en": "algorithmic management", "fr": "la gestion par algorithme"}],
+   "quiz": {"q": "What would the draft law forbid?", "options": ["Using AI at work", "Letting an algorithm fire a worker", "Hiring without a human interview"], "answer": 1},
+   "react": "Would you accept being evaluated by an algorithm in your future job? Why or why not?"
+  },
+  {
+   "id": "2026-12-21-4",
+   "theme": "usa",
+   "title": "Oregon takes OpenAI to court over teenagers",
+   "text": "In the United States, the state of Oregon is suing OpenAI, the company behind ChatGPT. Its attorney general, Dan Rayfield, is seeking more than two billion dollars.\n\nHe argues that the company broke consumer protection law because it was not transparent enough about the risks its chatbot poses to underage users.\n\nThe case is part of a wider movement. Across America, state officials are increasingly using existing laws on consumers and privacy to put pressure on AI companies, rather than waiting for Congress to pass new rules. For the tech industry, the risk is not one big federal law, but dozens of battles in different states.",
+   "sources": [["Privacy 108, Dec 2026", "https://privacy108.com.au/insights/ai-news-in-case-you-missed-it-december-2026/"]],
+   "vocab": [{"en": "to sue", "fr": "poursuivre en justice"}, {"en": "an attorney general", "fr": "un procureur général (d'un État américain)"}, {"en": "underage users", "fr": "les utilisateurs mineurs"}, {"en": "consumer protection", "fr": "la protection des consommateurs"}],
+   "quiz": {"q": "Who is suing OpenAI?", "options": ["The US Congress", "The state of Oregon", "A group of parents"], "answer": 1},
+   "react": "Who should protect teenagers from chatbots: parents, companies or the state?"
+  },
+  {
+   "id": "2026-12-21-5",
+   "theme": "uk",
+   "title": "Net migration to the UK falls sharply",
+   "text": "New figures show that net migration to the United Kingdom has fallen to seventy-seven thousand. Around seven hundred and thirty-eight thousand people moved to the country, while six hundred and sixty-one thousand left.\n\nThat is a dramatic change for a country where immigration has dominated political debate since the Brexit referendum, and where the populist party Reform UK has built its success on the issue.\n\nIn the same week, the government announced changes to the national curriculum in England. One of them caught the attention of language teachers: studying a foreign language at GCSE will become optional. Critics fear that fewer British teenagers will learn French or Spanish, at a time when the country says it wants to rebuild its ties with Europe.",
+   "sources": [["The Spectator, Portrait of the week, Dec 2026", "https://www.spectator.com.au/2026/12/portrait-of-the-week-immigration-falls-the-national-curriculum-is-changed-and-a-huw-edwards-documentary-is-cancelled"]],
+   "vocab": [{"en": "net migration", "fr": "le solde migratoire"}, {"en": "to dominate the debate", "fr": "dominer le débat"}, {"en": "the national curriculum", "fr": "les programmes scolaires nationaux"}, {"en": "optional", "fr": "facultatif"}],
+   "quiz": {"q": "What was the UK's net migration figure?", "options": ["77,000", "661,000", "738,000"], "answer": 0},
+   "react": "Should learning a foreign language be compulsory at school?"
+  }
+ ]
+}
