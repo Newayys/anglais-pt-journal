@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "days": [
+  {
+   "date": "2026-12-22",
+   "title": "Rogue AI agents, a brave survivor, and Greenland's fears",
+   "themes": [
+    "tech",
+    "uk",
+    "usa",
+    "climat",
+    "espace"
+   ],
+   "audio": "days/2026-12-22/journal.mp3",
+   "data": "days/2026-12-22/day.json",
+   "duration": 338,
+   "words": [
+    "days/2026-12-22/words/v_c79534a5f859.mp3",
+    "days/2026-12-22/words/v_239e7a27b5c3.mp3",
+    "days/2026-12-22/words/v_e3fce0753665.mp3",
+    "days/2026-12-22/words/v_58846880cbd2.mp3",
+    "days/2026-12-22/words/v_8258d680df6c.mp3",
+    "days/2026-12-22/words/v_dffae6033e00.mp3",
+    "days/2026-12-22/words/v_285b28344fe2.mp3",
+    "days/2026-12-22/words/v_d5d7bce74dbd.mp3",
+    "days/2026-12-22/words/v_8b7a4bd22d68.mp3",
+    "days/2026-12-22/words/v_7e40e498b9e3.mp3",
+    "days/2026-12-22/words/v_f26ec0a769ce.mp3",
+    "days/2026-12-22/words/v_4b4b50342c91.mp3",
+    "days/2026-12-22/words/v_e08fcafee523.mp3",
+    "days/2026-12-22/words/v_2abd25f94dfb.mp3",
+    "days/2026-12-22/words/v_5820e0be9d5b.mp3",
+    "days/2026-12-22/words/v_871c1592abb7.mp3",
+    "days/2026-12-22/words/v_14724be4977c.mp3",
+    "days/2026-12-22/words/v_82ccf355f9a6.mp3",
+    "days/2026-12-22/words/v_4925b725c6f9.mp3",
+    "days/2026-12-22/words/v_01799809fee6.mp3"
+   ]
+  },
   {
    "date": "2026-12-21",
    "title": "French anger, new reactors, and AI at work",
