@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-23",
+ "title": "A rocket caught twice, a shrinking America, and the future of the BBC",
+ "intro": "Good morning, and welcome to your English news briefing for Wednesday the twenty-third of December. Five stories today: SpaceX catches a whole rocket, Russian propaganda in chatbot answers, deadly mudslides in Peru, more people leaving the United States than arriving, and a new way to pay for the BBC.",
+ "outro": "That's all for today. Pick one story and give your opinion on it out loud for one minute. Have a good day.",
+ "items": [
+  {
+   "id": "2026-12-23-1",
+   "theme": "espace",
+   "title": "SpaceX catches a whole rocket for the first time",
+   "text": "SpaceX has achieved what it calls a world first. On Tuesday, the upper stage of its giant Starship rocket flew back to its launch site in Texas and was caught in mid-air by the mechanical arms of the launch tower, nicknamed the chopsticks. The Super Heavy booster had been caught the day before, so the entire rocket has now been recovered.\n\nAccording to the company, it is the first time an orbital launch vehicle has been fully brought back to the launch pad. Elon Musk said both parts were in good shape and would fly again.\n\nThis matters because, for decades, rockets were thrown away after a single use, which made every launch extremely expensive. A fully reusable system could make space travel much cheaper. Musk argues it is essential to make humanity a multiplanetary species, and the next step is to prove that the same rocket can fly again and again.",
+   "sources": [
+    [
+     "Euronews, 22 Dec 2026",
+     "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "booster",
+     "fr": "propulseur, premier étage"
+    },
+    {
+     "en": "reusable",
+     "fr": "réutilisable"
+    },
+    {
+     "en": "to recover",
+     "fr": "récupérer"
+    },
+    {
+     "en": "a launch pad",
+     "fr": "un pas de tir"
+    }
+   ],
+   "quiz": {
+    "q": "Why is a fully reusable rocket important?",
+    "options": [
+     "It flies faster",
+     "It makes launches much cheaper",
+     "It carries more astronauts"
+    ],
+    "answer": 1
+   },
+   "react": "Is spending billions on space exploration justified when there are so many problems on Earth?"
+  },
+  {
+   "id": "2026-12-23-2",
+   "theme": "tech",
+   "title": "Russian propaganda is sneaking into chatbot answers",
+   "text": "A Berlin-based research group called Dosimeter says networks linked to the Kremlin are deliberately feeding false stories to AI chatbots. The method is simple: thousands of fake news sites publish cheap, machine-written articles, which are then picked up by AI assistants when users ask questions on topics that major media cover little.\n\nBefore Spain's snap election in November, the researchers asked ten chatbots five hundred questions in Spanish. The results varied widely. Around twenty-three per cent of DeepSeek's answers repeated a Kremlin narrative or cited sanctioned outlets like RT, compared with just one point four per cent for ChatGPT.\n\nAccording to a leak, the articles cost about fifty cents each. The researcher Pavel Gurov warns that for a machine there is no difference between these fake sites and a real newspaper. With more than half of adults in Spain and Germany now using chatbots, the group will next monitor the French elections in spring.",
+   "sources": [
+    [
+     "Euronews, 22 Dec 2026",
+     "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "disinformation",
+     "fr": "désinformation"
+    },
+    {
+     "en": "to feed false stories",
+     "fr": "alimenter de fausses informations"
+    },
+    {
+     "en": "a snap election",
+     "fr": "une élection anticipée"
+    },
+    {
+     "en": "sanctioned outlets",
+     "fr": "médias sous sanctions"
+    }
+   ],
+   "quiz": {
+    "q": "Which chatbot repeated Kremlin narratives least often in the study?",
+    "options": [
+     "DeepSeek",
+     "Grok",
+     "ChatGPT"
+    ],
+    "answer": 2
+   },
+   "react": "Should AI companies be held responsible when their chatbots spread propaganda?"
+  },
+  {
+   "id": "2026-12-23-3",
+   "theme": "climat",
+   "title": "Deadly mudslides as a record El Niño hits Peru",
+   "text": "At least twenty-three people, including five children, have died in a mudslide in the Puno region of southern Peru. After heavy rain on Monday night, rocks and debris swept two buses off a road and into a river. Some survivors escaped by breaking the windows, while more than one hundred people were injured. Days earlier, another mudslide had killed at least nineteen people in central Peru.\n\nThe authorities blame the rain on El Niño, a natural warming of the Pacific Ocean that changes weather patterns around the world. Peru's northern coast, usually very dry, has been hit by what is described as the most intense El Niño on record, and neighbouring Ecuador has also suffered deadly floods.\n\nEven if El Niño is a natural cycle, these disasters also show how poorer regions, with fragile roads and housing, pay the highest price.",
+   "sources": [
+    [
+     "Euronews, 22 Dec 2026",
+     "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
+    ],
+    [
+     "Euronews, 28 Nov 2026",
+     "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "a mudslide",
+     "fr": "une coulée de boue"
+    },
+    {
+     "en": "debris",
+     "fr": "des débris"
+    },
+    {
+     "en": "to be swept away",
+     "fr": "être emporté"
+    },
+    {
+     "en": "extreme weather",
+     "fr": "phénomènes météorologiques extrêmes"
+    }
+   ],
+   "quiz": {
+    "q": "What is El Niño?",
+    "options": [
+     "A natural warming of the Pacific Ocean",
+     "A type of volcano",
+     "A cold wind from Antarctica"
+    ],
+    "answer": 0
+   },
+   "react": "Should rich countries pay for the damage caused by extreme weather in poorer countries?"
+  },
+  {
+   "id": "2026-12-23-4",
+   "theme": "usa",
+   "title": "More people now leave the United States than arrive",
+   "text": "For the first time in seventy-two years, more people moved out of the United States than into it, according to new figures from the Census Bureau. Between July twenty twenty-five and July twenty twenty-six, the country lost a net total of more than twenty-eight thousand people through migration.\n\nAs a result, the population grew by only zero point one five per cent, one of the slowest rates ever recorded, similar to the worst of the Covid pandemic. Births outnumbering deaths were the only reason the population grew at all. Seventeen states lost inhabitants, more than at any time since the Second World War.\n\nThe change is dramatic: net immigration reached two point seven million in twenty twenty-four, under Joe Biden. It followed the Trump administration's crackdown, with raids, arrests and hundreds of thousands of deportations. The White House welcomed the figures on social media.",
+   "sources": [
+    [
+     "Euronews, 17 Dec 2026",
+     "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "net migration",
+     "fr": "solde migratoire"
+    },
+    {
+     "en": "a crackdown",
+     "fr": "une répression, un tour de vis"
+    },
+    {
+     "en": "a deportation",
+     "fr": "une expulsion"
+    },
+    {
+     "en": "labour shortages",
+     "fr": "pénuries de main-d'œuvre"
+    }
+   ],
+   "quiz": {
+    "q": "What was the only driver of US population growth last year?",
+    "options": [
+     "Immigration",
+     "Births outnumbering deaths",
+     "Students from abroad"
+    ],
+    "answer": 1
+   },
+   "react": "Can a country stay prosperous if it closes its doors to immigrants?"
+  },
+  {
+   "id": "2026-12-23-5",
+   "theme": "uk",
+   "title": "Every British home to pay for the BBC",
+   "text": "The British government wants to scrap the BBC licence fee. Today, only households that watch live television pay one hundred and eighty pounds a year. Under Prime Minister Andy Burnham's plan, it would be replaced from twenty twenty-eight by a levy of one hundred and fifty pounds paid by every home, including those that only use streaming services.\n\nMr Burnham says ninety-five per cent of people use the BBC but only eighty per cent pay for it, and he argues the broadcaster is needed more than ever against Russian propaganda. The plan also bans political appointments to the BBC board and promises a hardship fund for poorer families.\n\nThe opposition is furious. Conservative leader Kemi Badenoch calls it a tax on every family, while Nigel Farage of Reform UK calls it extortion. The debate comes as Donald Trump is suing the BBC over an edited documentary.",
+   "sources": [
+    [
+     "Euronews, 16 Dec 2026",
+     "https://www.euronews.com/2026/12/16/every-uk-household-to-pay-for-bbc-under-burnhams-licence-fee-overhaul"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "the licence fee",
+     "fr": "la redevance audiovisuelle"
+    },
+    {
+     "en": "a levy",
+     "fr": "une taxe, un prélèvement"
+    },
+    {
+     "en": "a public broadcaster",
+     "fr": "un service public audiovisuel"
+    },
+    {
+     "en": "a hardship fund",
+     "fr": "un fonds d'aide aux plus démunis"
+    }
+   ],
+   "quiz": {
+    "q": "How much would every UK household pay under the new plan?",
+    "options": [
+     "One hundred and fifty pounds",
+     "One hundred and eighty pounds",
+     "Two hundred pounds"
+    ],
+    "answer": 0
+   },
+   "react": "Should everyone pay for public service media, even if they never watch it?"
+  }
+ ]
+}
