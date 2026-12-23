@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "days": [
+  {
+   "date": "2026-12-23",
+   "title": "A rocket caught twice, a shrinking America, and the future of the BBC",
+   "themes": [
+    "espace",
+    "tech",
+    "climat",
+    "usa",
+    "uk"
+   ],
+   "audio": "days/2026-12-23/journal.mp3",
+   "data": "days/2026-12-23/day.json",
+   "duration": 325,
+   "words": [
+    "days/2026-12-23/words/v_3a4941acf7e7.mp3",
+    "days/2026-12-23/words/v_04d339a9612d.mp3",
+    "days/2026-12-23/words/v_f1fe56db7d76.mp3",
+    "days/2026-12-23/words/v_ce8ff1da325b.mp3",
+    "days/2026-12-23/words/v_860f9a69beee.mp3",
+    "days/2026-12-23/words/v_63a7b9113651.mp3",
+    "days/2026-12-23/words/v_8ead1991d6d1.mp3",
+    "days/2026-12-23/words/v_716860c5c5eb.mp3",
+    "days/2026-12-23/words/v_73a103c54628.mp3",
+    "days/2026-12-23/words/v_6aa5cd51ee8e.mp3",
+    "days/2026-12-23/words/v_7f2fbf4abd1a.mp3",
+    "days/2026-12-23/words/v_0820f269cf7b.mp3",
+    "days/2026-12-23/words/v_0fee69a51d68.mp3",
+    "days/2026-12-23/words/v_8c9ecf1bb80c.mp3",
+    "days/2026-12-23/words/v_76992be7c2dc.mp3",
+    "days/2026-12-23/words/v_31d411dc4a17.mp3",
+    "days/2026-12-23/words/v_234f34f57835.mp3",
+    "days/2026-12-23/words/v_f1c10e5cf75f.mp3",
+    "days/2026-12-23/words/v_cb2ec8877fd5.mp3",
+    "days/2026-12-23/words/v_2f95c7b3a078.mp3"
+   ]
+  },
   {
    "date": "2026-12-22",
    "title": "Rogue AI agents, a brave survivor, and Greenland's fears",
