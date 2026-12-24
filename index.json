@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "days": [
+  {
+   "date": "2026-12-24",
+   "title": "Rented AI chips, magic mushroom medicine, and slower Swiss motorways",
+   "themes": [
+    "tech",
+    "usa",
+    "climat",
+    "societe",
+    "espace"
+   ],
+   "audio": "days/2026-12-24/journal.mp3",
+   "data": "days/2026-12-24/day.json",
+   "duration": 327,
+   "words": [
+    "days/2026-12-24/words/v_427e485c72b2.mp3",
+    "days/2026-12-24/words/v_90b3c92538ff.mp3",
+    "days/2026-12-24/words/v_4d1bf789d2ca.mp3",
+    "days/2026-12-24/words/v_d20dbb795f67.mp3",
+    "days/2026-12-24/words/v_67c9abe8d658.mp3",
+    "days/2026-12-24/words/v_acdbee1628f2.mp3",
+    "days/2026-12-24/words/v_fe4c4cfd8ded.mp3",
+    "days/2026-12-24/words/v_fa9f96e82a33.mp3",
+    "days/2026-12-24/words/v_7d49da5767cb.mp3",
+    "days/2026-12-24/words/v_96132850912f.mp3",
+    "days/2026-12-24/words/v_2ffd2badd8f5.mp3",
+    "days/2026-12-24/words/v_5c58b9aab3cb.mp3",
+    "days/2026-12-24/words/v_352f9d142e5d.mp3",
+    "days/2026-12-24/words/v_a741efcae102.mp3",
+    "days/2026-12-24/words/v_98bfbebd3676.mp3",
+    "days/2026-12-24/words/v_7b9fe824525b.mp3",
+    "days/2026-12-24/words/v_f738c8bab399.mp3",
+    "days/2026-12-24/words/v_248fa38a9d4f.mp3",
+    "days/2026-12-24/words/v_6a7ce1272e26.mp3",
+    "days/2026-12-24/words/v_18257297fca2.mp3"
+   ]
+  },
   {
    "date": "2026-12-23",
    "title": "A rocket caught twice, a shrinking America, and the future of the BBC",
