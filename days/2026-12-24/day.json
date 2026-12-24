@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-24",
+ "title": "Rented AI chips, magic mushroom medicine, and slower Swiss motorways",
+ "intro": "Good morning, and welcome to your English news briefing for Thursday the twenty-fourth of December, Christmas Eve. Five stories today: Nvidia rents its AI chips to customers it does not trust, America could approve a magic mushroom treatment, Switzerland may slow its motorways to save diesel, France moves its presidential election, and a global study on healthy ageing.",
+ "outro": "That's all for today. Pick one story and give your opinion on it out loud for one minute. Merry Christmas, and have a good day.",
+ "items": [
+  {
+   "id": "2026-12-24-1",
+   "theme": "tech",
+   "title": "Nvidia will rent its AI chips to customers it does not trust",
+   "text": "Nvidia, the American company whose chips power most of the world's artificial intelligence, is changing the way it sells them. Its boss, Jensen Huang, said on a podcast that trusted partners in the United States and abroad could still buy the chips outright. But when Nvidia has doubts about a buyer, it will keep ownership of the hardware, so the customer will in effect be renting it.\n\nThe aim is to contain a scandal over Chinese access to its technology. Earlier this month, Huang admitted to a Senate panel that computers containing Nvidia chips had been smuggled into China. By remaining the owner, he says, Nvidia can track each chip for its entire life, and some data centres abroad will have to use a tracking tool.\n\nThe announcement came just after both houses of Congress approved a law to keep advanced chips away from America's rivals.",
+   "sources": [
+    [
+     "Euronews / AP, 23 Dec 2026",
+     "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "to smuggle",
+     "fr": "faire passer en contrebande"
+    },
+    {
+     "en": "outright",
+     "fr": "en pleine propriété, d'un coup"
+    },
+    {
+     "en": "export controls",
+     "fr": "contrôles à l'exportation"
+    },
+    {
+     "en": "a rival",
+     "fr": "un concurrent, un adversaire"
+    }
+   ],
+   "quiz": {
+    "q": "What will Nvidia do when it doubts a buyer?",
+    "options": [
+     "Refuse to sell any chips",
+     "Keep ownership of the chips",
+     "Sell older chips only"
+    ],
+    "answer": 1
+   },
+   "react": "Should governments control who can buy powerful AI technology, or should the market be free?"
+  },
+  {
+   "id": "2026-12-24-2",
+   "theme": "usa",
+   "title": "America could approve a magic mushroom treatment",
+   "text": "The United States may soon approve its first psychedelic treatment for depression. The Food and Drug Administration, the agency that authorises new medicines, has set a deadline of early July twenty twenty-seven to decide on a drug based on psilocybin, the active ingredient in magic mushrooms. It was developed by Compass Pathways, a British company, for patients whose depression does not respond to other treatments.\n\nThe firm had hoped for an answer by the end of December, but the agency says it has found no problems so far and plans to act early. Three studies showed that patients' symptoms improved.\n\nThe case is also political. President Donald Trump signed an executive order to speed up research on psychedelics, even though these substances remain illegal under federal law. Supporters see a breakthrough for mental health; critics worry about safety and abuse.",
+   "sources": [
+    [
+     "Euronews, 23 Dec 2026",
+     "https://www.euronews.com/2026/12/23/us-to-decide-on-first-psychedelic-depression-treatment-in-2027"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "a deadline",
+     "fr": "une date limite"
+    },
+    {
+     "en": "treatment-resistant",
+     "fr": "résistant aux traitements"
+    },
+    {
+     "en": "an executive order",
+     "fr": "un décret présidentiel"
+    },
+    {
+     "en": "a breakthrough",
+     "fr": "une avancée majeure"
+    }
+   ],
+   "quiz": {
+    "q": "What is psilocybin?",
+    "options": [
+     "A new antidepressant pill made in a lab",
+     "The active ingredient in magic mushrooms",
+     "A brain stimulation device"
+    ],
+    "answer": 1
+   },
+   "react": "Should illegal drugs be used as medicine if studies show they help patients?"
+  },
+  {
+   "id": "2026-12-24-3",
+   "theme": "climat",
+   "title": "Switzerland may slow motorways to save diesel",
+   "text": "Switzerland is considering a temporary speed limit of eighty kilometres per hour on its motorways, instead of one hundred and twenty, to save fuel. The country fears a long diesel shortage. Prices have soared since the war with Iran and the blockade of the Strait of Hormuz, and Switzerland's only oil refinery broke down in September. In October, the government had to release forty-five million litres of diesel from its emergency reserves.\n\nThe economy minister, Guy Parmelin, says that slowing down is the simplest and most effective measure. According to one expert, a car driving at eighty uses about forty per cent less fuel than at one hundred and twenty.\n\nBut the idea is controversial. Parmelin's own right-wing party calls it unacceptable, and opponents point out that drivers would lose around twenty-five minutes every hundred kilometres. The government could impose the limit without a vote in parliament.",
+   "sources": [
+    [
+     "Euronews, 23 Dec 2026",
+     "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "a speed limit",
+     "fr": "une limitation de vitesse"
+    },
+    {
+     "en": "a shortage",
+     "fr": "une pénurie"
+    },
+    {
+     "en": "a refinery",
+     "fr": "une raffinerie"
+    },
+    {
+     "en": "to soar",
+     "fr": "s'envoler, monter en flèche"
+    }
+   ],
+   "quiz": {
+    "q": "Why is Switzerland short of diesel?",
+    "options": [
+     "A strike by lorry drivers",
+     "The Iran war and a refinery breakdown",
+     "A ban on Russian oil"
+    ],
+    "answer": 1
+   },
+   "react": "Would you accept driving more slowly to save energy and cut emissions?"
+  },
+  {
+   "id": "2026-12-24-4",
+   "theme": "societe",
+   "title": "France moves its presidential election forward",
+   "text": "France has changed the dates of its next presidential election. The first round will now take place on the eleventh of April twenty twenty-seven, and the second round two weeks later, on the twenty-fifth of April. The Élysée Palace announced the decision after new consultations with the political parties.\n\nUnder the previous plan, the decisive second round would have fallen on the second of May, the day after the traditional May Day demonstrations. Politicians from across the spectrum criticised that choice, fearing that protests and tensions could weigh on the vote.\n\nThe new dates are not perfect either: they fall during the spring school holidays, which could encourage some voters to stay away. Candidates will be able to start collecting the signatures of elected officials they need once the official decree is published, expected at the end of January.",
+   "sources": [
+    [
+     "Euronews, 23 Dec 2026",
+     "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "the first round",
+     "fr": "le premier tour"
+    },
+    {
+     "en": "a run-off",
+     "fr": "un second tour"
+    },
+    {
+     "en": "across the political spectrum",
+     "fr": "de tous bords politiques"
+    },
+    {
+     "en": "turnout",
+     "fr": "la participation"
+    }
+   ],
+   "quiz": {
+    "q": "When will the second round now take place?",
+    "options": [
+     "Second of May",
+     "Eleventh of April",
+     "Twenty-fifth of April"
+    ],
+    "answer": 2
+   },
+   "react": "Should voting be made compulsory to avoid low turnout during holidays?"
+  },
+  {
+   "id": "2026-12-24-5",
+   "theme": "espace",
+   "title": "We live longer, but not always in better health",
+   "text": "A major study published in The Lancet Public Health has measured how healthily people age around the world. Researchers examined one hundred and forty age-related diseases in two hundred and four countries between nineteen ninety and twenty twenty-three.\n\nThe good news is that age-related disease has declined in every region, mostly thanks to progress against heart attacks, strokes and infections. The bad news is that this mainly prevents early deaths. Older people live longer, but they spend more of those extra years with chronic illnesses such as cancer or lung disease.\n\nThe study also reveals growing inequality. Singapore, San Marino, Japan and South Korea are at the top. In San Marino, people reach seventy-seven before facing the health problems of an average sixty-five-year-old. In the Pacific island of Nauru, the same burden arrives at forty-two. Rich regions gained more than eight years of healthy life, poorer ones less than three.",
+   "sources": [
+    [
+     "Euronews, 23 Dec 2026",
+     "https://www.euronews.com/2026/12/23/where-in-the-world-are-people-ageing-the-healthiest"
+    ]
+   ],
+   "vocab": [
+    {
+     "en": "life expectancy",
+     "fr": "l'espérance de vie"
+    },
+    {
+     "en": "a chronic illness",
+     "fr": "une maladie chronique"
+    },
+    {
+     "en": "a burden",
+     "fr": "un fardeau"
+    },
+    {
+     "en": "to widen",
+     "fr": "se creuser, s'élargir"
+    }
+   ],
+   "quiz": {
+    "q": "What is the main limit of the progress described?",
+    "options": [
+     "It only concerns young people",
+     "People live longer but often with chronic illness",
+     "It only happened in poor countries"
+    ],
+    "answer": 1
+   },
+   "react": "Is it more important to live longer or to live in good health? What should governments prioritise?"
+  }
+ ]
+}
