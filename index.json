@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "days": [
+  {
+   "date": "2026-12-25",
+   "title": "An AI regulator, Christmas jobs, and a heatwave in Rio",
+   "themes": [
+    "tech",
+    "uk",
+    "usa",
+    "climat",
+    "espace"
+   ],
+   "audio": "days/2026-12-25/journal.mp3",
+   "data": "days/2026-12-25/day.json",
+   "duration": 332,
+   "words": [
+    "days/2026-12-25/words/v_989348ba43aa.mp3",
+    "days/2026-12-25/words/v_b6a8130154bb.mp3",
+    "days/2026-12-25/words/v_cae55bd316e9.mp3",
+    "days/2026-12-25/words/v_ad186c5878db.mp3",
+    "days/2026-12-25/words/v_8c20010ca724.mp3",
+    "days/2026-12-25/words/v_a4a32cd29fdc.mp3",
+    "days/2026-12-25/words/v_88a510602b39.mp3",
+    "days/2026-12-25/words/v_fb9dd7fb9a13.mp3",
+    "days/2026-12-25/words/v_96b3e62b7d3a.mp3",
+    "days/2026-12-25/words/v_0121082c1274.mp3",
+    "days/2026-12-25/words/v_0cda39c4707f.mp3",
+    "days/2026-12-25/words/v_078ddf3fd0e8.mp3",
+    "days/2026-12-25/words/v_8b1f47630e08.mp3",
+    "days/2026-12-25/words/v_931308947502.mp3",
+    "days/2026-12-25/words/v_8b7a4bd22d68.mp3",
+    "days/2026-12-25/words/v_81e2e5f4ed0e.mp3",
+    "days/2026-12-25/words/v_884554d46a2d.mp3",
+    "days/2026-12-25/words/v_95ef9f4eaf90.mp3",
+    "days/2026-12-25/words/v_83e4fbbbb4a2.mp3",
+    "days/2026-12-25/words/v_eac2a76e42e5.mp3"
+   ]
+  },
   {
    "date": "2026-12-24",
    "title": "Rented AI chips, magic mushroom medicine, and slower Swiss motorways",
