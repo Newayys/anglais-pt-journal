@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-25",
+ "title": "An AI regulator, Christmas jobs, and a heatwave in Rio",
+ "intro": "Good morning, and welcome to your English news briefing for Friday the twenty-fifth of December, Christmas Day. Five stories today: OpenAI's boss asks Washington for an AI regulator, a strange jump in Christmas job ads in the UK, America and China extend their trade truce, Rio de Janeiro faces record heat, and France speeds up access to a new cancer drug.",
+ "outro": "That's all for today. Choose one story and talk about it out loud for one minute. Merry Christmas, and enjoy your day.",
+ "items": [
+  {
+   "id": "2026-12-25-1",
+   "theme": "tech",
+   "title": "OpenAI's boss asks for an AI regulator",
+   "text": "Sam Altman, the head of OpenAI, says artificial intelligence has reached an urgent moment. In a post on X, he claimed that today's models are already smarter than humans in some important ways, and that his company had chosen to slow down its progress in order to focus on safety.\n\nHe now wants Washington to create a federal agency for AI. It would supervise only the handful of firms building the most powerful systems, set common limits on what models can do, and inspect their work. One day, it could even cap how intelligent AI is allowed to become compared with people. Altman prefers one national rulebook to a patchwork of state laws.\n\nEurope, however, already has something similar. Since August, the EU's AI Act has required the makers of large models to explain how they were built and to reduce risks to society, with fines of up to three percent of global turnover.",
+   "sources": [
+    ["Euronews, 24 Dec 2026", "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one"]
+   ],
+   "vocab": [
+    {"en": "a regulator", "fr": "une autorité de régulation"},
+    {"en": "a patchwork", "fr": "une mosaïque, un ensemble disparate"},
+    {"en": "to cap", "fr": "plafonner"},
+    {"en": "turnover", "fr": "chiffre d'affaires"}
+   ],
+   "quiz": {
+    "q": "What kind of body does Sam Altman want to create?",
+    "options": ["A private club of AI firms", "A federal agency to oversee AI", "A United Nations AI court"],
+    "answer": 1
+   },
+   "react": "Can we trust tech companies to regulate themselves, or must governments set the rules for AI?"
+  },
+  {
+   "id": "2026-12-25-2",
+   "theme": "uk",
+   "title": "A strange jump in Christmas job ads in Britain",
+   "text": "In November, Christmas jobs suddenly made up two percent of all job ads in the UK on the website Indeed. That is the highest share since at least twenty eighteen, and double last year's peak. But the boom did not last: by early December, seasonal jobs had fallen to half a percent of ads, slightly less than a year earlier.\n\nAccording to an economist at Indeed, the spike was mostly caused by a single large retailer posting an unusually high number of offers. The wider picture is gloomy: job ads in Britain dropped by eleven percent between January and October, and retail and hospitality are hiring less than last year.\n\nTypical Christmas roles include sales assistants, warehouse workers and mail sorters, and most pay between about twelve and fourteen pounds an hour. They attract students, carers and people who need extra income, so competition for each post may be fierce.",
+   "sources": [
+    ["Euronews, 24 Dec 2026", "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"]
+   ],
+   "vocab": [
+    {"en": "a seasonal job", "fr": "un emploi saisonnier"},
+    {"en": "a spike", "fr": "un pic, une flambée"},
+    {"en": "a retailer", "fr": "un distributeur, une enseigne"},
+    {"en": "gloomy", "fr": "morose, sombre"}
+   ],
+   "quiz": {
+    "q": "What mainly explains the jump in Christmas job ads?",
+    "options": ["A new government scheme", "One big retailer posting many offers", "A booming British economy"],
+    "answer": 1
+   },
+   "react": "Are temporary jobs a good first experience for students, or do they mostly exploit young workers?"
+  },
+  {
+   "id": "2026-12-25-3",
+   "theme": "usa",
+   "title": "America and China extend their trade truce",
+   "text": "The United States and China have agreed to extend their trade truce by six months, until July twenty twenty-seven. The deal, first reached in South Korea in October last year, was due to end in January. It follows a meeting between Donald Trump and Xi Jinping at the G twenty summit in Florida last week.\n\nUnder the truce, existing tariffs stay in place, and Washington expects Beijing to keep exporting rare earths, the metals needed for electronics and electric cars. Before the agreement, America had imposed taxes of up to one hundred and forty-five percent on Chinese goods.\n\nTensions remain, though. Congress has just passed a law to restrict China's access to advanced chips, and it could also force allies such as Japan and the Netherlands to follow. The Dutch called the bill unnecessary, and EU leaders protested. Asked whether he would sign it, Trump simply said: we'll see.",
+   "sources": [
+    ["Euronews / Reuters / AP, 24 Dec 2026", "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"]
+   ],
+   "vocab": [
+    {"en": "a truce", "fr": "une trêve"},
+    {"en": "a tariff", "fr": "un droit de douane"},
+    {"en": "rare earths", "fr": "les terres rares"},
+    {"en": "a bill", "fr": "un projet de loi"}
+   ],
+   "quiz": {
+    "q": "Until when has the US-China trade truce been extended?",
+    "options": ["January twenty twenty-seven", "July twenty twenty-seven", "December twenty twenty-eight"],
+    "answer": 1
+   },
+   "react": "Do trade wars protect national jobs, or do they mostly hurt consumers?"
+  },
+  {
+   "id": "2026-12-25-4",
+   "theme": "climat",
+   "title": "Rio de Janeiro reaches its highest heat alert",
+   "text": "For the first time, Rio de Janeiro has activated level five, the top of the heat alert scale it created in twenty twenty-four. Residents received a warning on their phones asking them to watch over older people, children and pets. The heat index stayed above forty-four degrees for at least two hours, and forecasters expect forty degrees on Christmas Day, with a felt temperature of forty-five.\n\nAt this level, the city opens cool, air-conditioned spaces with drinking water in parks and libraries, and it suspends outdoor work, sport and large events. To make things worse, more than forty-one thousand homes were without electricity on Christmas Eve, after a storm damaged the network.\n\nThe heatwave could push temperatures seven degrees above normal and last until New Year's Day. Experts point to El Niño, the warming of Pacific waters, which adds to the effects of climate change.",
+   "sources": [
+    ["Euronews, 24 Dec 2026", "https://www.euronews.com/2026/12/24/rio-de-janeiro-activates-first-level-5-heat-alert-over-41000-homes-without-power"]
+   ],
+   "vocab": [
+    {"en": "a heatwave", "fr": "une vague de chaleur, une canicule"},
+    {"en": "a power cut", "fr": "une coupure de courant"},
+    {"en": "to suspend", "fr": "suspendre"},
+    {"en": "vulnerable people", "fr": "les personnes fragiles"}
+   ],
+   "quiz": {
+    "q": "Why were thousands of homes in Rio without power?",
+    "options": ["A storm damaged the network", "A strike at the power plant", "A cyberattack"],
+    "answer": 0
+   },
+   "react": "How should cities adapt to more frequent and more extreme heatwaves?"
+  },
+  {
+   "id": "2026-12-25-5",
+   "theme": "espace",
+   "title": "France speeds up access to a new cancer drug",
+   "text": "Emmanuel Macron announced on Christmas Eve that he had obtained fast access in France to Rasonque, a new treatment for advanced pancreatic cancer, one of the deadliest forms of the disease. The French health insurance system should cover it from January.\n\nThe drug is a daily pill for patients whose cancer has already spread. It does not cure the disease, but it slows the growth of tumours. In trials, patients lived twelve point four months on average, compared with six point seven months with standard chemotherapy. It costs more than thirty-five thousand euros a month, and it was available in the United States, Germany and Italy before France.\n\nThe decision follows pressure from patients. One of them, Valérie Paecht, launched a petition signed by more than sixty-two thousand people and even took legal action against the government. Around sixteen thousand people are diagnosed with this cancer in France every year.",
+   "sources": [
+    ["Euronews, 24 Dec 2026", "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu"]
+   ],
+   "vocab": [
+    {"en": "a breakthrough drug", "fr": "un médicament innovant"},
+    {"en": "to be covered by health insurance", "fr": "être remboursé par l'Assurance maladie"},
+    {"en": "a petition", "fr": "une pétition"},
+    {"en": "a tumour", "fr": "une tumeur"}
+   ],
+   "quiz": {
+    "q": "What does Rasonque do?",
+    "options": ["It cures pancreatic cancer", "It slows the growth of tumours", "It prevents cancer in healthy people"],
+    "answer": 1
+   },
+   "react": "Should public health systems pay for very expensive drugs that extend life by only a few months?"
+  }
+ ]
+}
