@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-26",
+  "title": "The King's warning, a delivery strike, and smoky fireplaces",
+  "intro": "Good morning, and welcome to your English news briefing for Saturday the twenty-sixth of December, Boxing Day. Five stories today: the King warns about technology in his Christmas message, a new American law angers European food producers, delivery riders strike in Spain, Iberia suffers a data breach, and the hidden pollution of a cosy log fire.",
+  "outro": "That's all for today. Pick one story and give your opinion out loud for one minute. Enjoy your Boxing Day.",
+  "items": [
+    {
+      "id": "2026-12-26-1",
+      "theme": "uk",
+      "title": "The King's Christmas warning about technology",
+      "text": "For the first time, King Charles recorded his Christmas message at Highgrove, his private home in Gloucestershire. It was his fifth festive address since he became king in two thousand and twenty-two, and it was broadcast on Christmas Day while the royal family attended church at Sandringham. Queen Camilla was absent, recovering from seasonal flu.\n\nThe King began by recalling the first royal Christmas broadcast, made on the radio by his great-grandfather in nineteen thirty-two. He then turned to the present. New technologies, he said, are advancing faster than ever, with an almost limitless potential for great good but also for great harm.\n\nWithout ever naming artificial intelligence, he argued that what makes us human, our kindness and our wish to help others, cannot be written in computer code. Technology, he concluded, must never eclipse the light of humanity within us.",
+      "sources": [
+        [
+          "Euronews, 25 Dec 2026",
+          "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "an address",
+          "fr": "un discours, une allocution"
+        },
+        {
+          "en": "to recall",
+          "fr": "rappeler, évoquer"
+        },
+        {
+          "en": "limitless",
+          "fr": "illimité"
+        },
+        {
+          "en": "to eclipse",
+          "fr": "éclipser, faire de l'ombre à"
+        }
+      ],
+      "quiz": {
+        "q": "Where was the King's Christmas message recorded this year?",
+        "options": [
+          "At Buckingham Palace",
+          "At his home, Highgrove",
+          "In Westminster Abbey"
+        ],
+        "answer": 1
+      },
+      "react": "Is the King right that some human qualities can never be replaced by machines?"
+    },
+    {
+      "id": "2026-12-26-2",
+      "theme": "usa",
+      "title": "A US farm law angers European cheese makers",
+      "text": "Just before Christmas, President Trump signed a new farm law, the Farm, Food and National Security Act. One section lists traditional food and drink names that the American government must now promote abroad. They include prosciutto, Gorgonzola, pecorino, chorizo and bratwurst, as well as Black Forest ham and several German beer styles.\n\nIn the European Union, many of these names are protected geographical indications. That means only producers from a specific region can use them. The new law does not change the rules inside Europe, but it tells American negotiators to fight for the right to use these names in other markets.\n\nEuropean farmers are furious. Italy and Spain have criticised the law, and French producers fear that Brie and Camembert could be next. Around thirty percent of Brie de Meaux is exported to the United States. American dairy firms, however, say these names are simply generic words.",
+      "sources": [
+        [
+          "Euronews, 25 Dec 2026",
+          "https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a geographical indication",
+          "fr": "une indication géographique (IGP, AOP)"
+        },
+        {
+          "en": "generic",
+          "fr": "générique, commun"
+        },
+        {
+          "en": "a negotiator",
+          "fr": "un négociateur"
+        },
+        {
+          "en": "dairy",
+          "fr": "laitier, produits laitiers"
+        }
+      ],
+      "quiz": {
+        "q": "What does the new American law ask US negotiators to do?",
+        "options": [
+          "Ban European cheese imports",
+          "Win the right to use European food names in other markets",
+          "Change the EU's own food rules"
+        ],
+        "answer": 1
+      },
+      "react": "Should a name like Gorgonzola belong only to one region, or can anyone use it?"
+    },
+    {
+      "id": "2026-12-26-3",
+      "theme": "societe",
+      "title": "Spanish delivery riders strike at Christmas",
+      "text": "Food delivery in Spain was disrupted on Christmas Day. The trade union CCOO called a thirty-three-hour strike of riders working for Glovo, Uber Eats and Just Eat, from midnight on Christmas Day until nine o'clock this Saturday morning. According to the union, more than forty-five thousand workers were called to stop work.\n\nThe riders want higher pay. In particular, they ask to be paid for the full distance of every order, at twenty-six cents per kilometre, and to receive extra money for night work, bad weather, dangerous conditions and deliveries to buildings with no lift.\n\nGlovo suspended its service in some areas. The union calls this a lockout and has complained to the labour inspectorate. It also accuses some subcontractors of offering bonuses to break the strike. The protest will start again on New Year's Day, and the union is asking customers not to order on either date.",
+      "sources": [
+        [
+          "Euronews, 25 Dec 2026",
+          "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a trade union",
+          "fr": "un syndicat"
+        },
+        {
+          "en": "a rider",
+          "fr": "un livreur (à vélo, à scooter)"
+        },
+        {
+          "en": "a lockout",
+          "fr": "un lock-out, une fermeture patronale"
+        },
+        {
+          "en": "a subcontractor",
+          "fr": "un sous-traitant"
+        }
+      ],
+      "quiz": {
+        "q": "How long was the Christmas strike of delivery riders?",
+        "options": [
+          "Thirty-three hours",
+          "One week",
+          "Twelve hours"
+        ],
+        "answer": 0
+      },
+      "react": "Would you refuse to order food during a riders' strike? Why or why not?"
+    },
+    {
+      "id": "2026-12-26-4",
+      "theme": "tech",
+      "title": "Hackers get into Iberia's lost luggage system",
+      "text": "The Spanish airline Iberia has admitted a new cyberattack. Someone gained unauthorised access to the computer system it uses to manage lost suitcases. The airline began emailing affected passengers on Christmas Eve.\n\nThe stolen information includes names, email addresses, phone numbers, ticket numbers, flight routes, baggage tags and the address where a bag was to be delivered. Iberia says passwords and bank card details were not touched, and that only a very small number of people are affected, although it has not given a figure.\n\nExperts warn that the real danger is phishing. With a ticket number and a route, a criminal can write a very convincing fake message pretending to come from the airline. Passengers are advised to check any unexpected email carefully. This is not Iberia's first incident: it was hacked in November last year, and in March it was fined six hundred and fifty thousand euros for weak security.",
+      "sources": [
+        [
+          "Euronews, 25 Dec 2026",
+          "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a data breach",
+          "fr": "une fuite de données"
+        },
+        {
+          "en": "unauthorised access",
+          "fr": "un accès non autorisé"
+        },
+        {
+          "en": "phishing",
+          "fr": "l'hameçonnage"
+        },
+        {
+          "en": "to be fined",
+          "fr": "recevoir une amende"
+        }
+      ],
+      "quiz": {
+        "q": "According to experts, what is the main risk for affected passengers?",
+        "options": [
+          "Losing their luggage again",
+          "Receiving convincing fake messages",
+          "Having their flights cancelled"
+        ],
+        "answer": 1
+      },
+      "react": "Are companies doing enough to protect our personal data? What more should they do?"
+    },
+    {
+      "id": "2026-12-26-5",
+      "theme": "climat",
+      "title": "The hidden pollution of a Christmas fire",
+      "text": "A crackling log fire is part of many Christmas traditions, but it comes at a cost for the air we breathe. Burning wood releases fine particles, known as PM two point five, which can enter deep into the lungs. In London, home wood burning causes more than fifteen percent of these emissions. In some cities in Poland, Romania and northern Italy, wood and coal heating produce more than half.\n\nBans can work. After Kraków banned wood and coal in fireplaces and stoves in twenty nineteen, fine particle levels fell by up to thirty-six percent. In France, Lyon has banned open fireplaces since twenty twenty-three, and nearly three hundred towns around Grenoble followed this year.\n\nFor those who still want a fire, experts advise burning only dry wood, never painted furniture, and sweeping the chimney regularly. An open fireplace produces about six times more particles than a modern stove.",
+      "sources": [
+        [
+          "Euronews, 25 Dec 2026",
+          "https://www.euronews.com/2026/12/25/lighting-a-fire-this-christmas-these-simple-steps-could-help-everyone-breathe-a-little-eas"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "fine particles",
+          "fr": "les particules fines"
+        },
+        {
+          "en": "a stove",
+          "fr": "un poêle"
+        },
+        {
+          "en": "a chimney sweep",
+          "fr": "un ramoneur"
+        },
+        {
+          "en": "emissions",
+          "fr": "les émissions, les rejets"
+        }
+      ],
+      "quiz": {
+        "q": "What happened in Kraków after it banned wood and coal heating?",
+        "options": [
+          "Fine particle levels fell by up to thirty-six percent",
+          "Pollution doubled",
+          "Nothing changed"
+        ],
+        "answer": 0
+      },
+      "react": "Should cities ban wood fires to protect public health, even if it ends a tradition?"
+    }
+  ]
+}
