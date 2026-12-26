@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "days": [
+  {
+   "date": "2026-12-26",
+   "title": "The King's warning, a delivery strike, and smoky fireplaces",
+   "themes": [
+    "uk",
+    "usa",
+    "societe",
+    "tech",
+    "climat"
+   ],
+   "audio": "days/2026-12-26/journal.mp3",
+   "data": "days/2026-12-26/day.json",
+   "duration": 330,
+   "words": [
+    "days/2026-12-26/words/v_be1c45786f56.mp3",
+    "days/2026-12-26/words/v_a8737631646b.mp3",
+    "days/2026-12-26/words/v_4d53da8784a2.mp3",
+    "days/2026-12-26/words/v_959be0ecaf19.mp3",
+    "days/2026-12-26/words/v_532a264fcdba.mp3",
+    "days/2026-12-26/words/v_2233069a3ca2.mp3",
+    "days/2026-12-26/words/v_0fe3ca593ae7.mp3",
+    "days/2026-12-26/words/v_e5dee8e87045.mp3",
+    "days/2026-12-26/words/v_b54e8fc724dd.mp3",
+    "days/2026-12-26/words/v_5c33819cec2b.mp3",
+    "days/2026-12-26/words/v_886f1e878d9a.mp3",
+    "days/2026-12-26/words/v_a35e746ddbf7.mp3",
+    "days/2026-12-26/words/v_891e53c8de72.mp3",
+    "days/2026-12-26/words/v_46a808cfd5be.mp3",
+    "days/2026-12-26/words/v_1783b322c092.mp3",
+    "days/2026-12-26/words/v_57024125b8d8.mp3",
+    "days/2026-12-26/words/v_5f43550323ca.mp3",
+    "days/2026-12-26/words/v_c77e4292e0f0.mp3",
+    "days/2026-12-26/words/v_8bfe566700de.mp3",
+    "days/2026-12-26/words/v_d5fe6acacfc8.mp3"
+   ]
+  },
   {
    "date": "2026-12-25",
    "title": "An AI regulator, Christmas jobs, and a heatwave in Rio",
