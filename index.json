@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "days": [
+  {
+   "date": "2026-12-27",
+   "title": "Data centre rebels, a volcano wakes, and the slang of 2026",
+   "themes": [
+    "tech",
+    "social",
+    "usa",
+    "espace",
+    "climat"
+   ],
+   "audio": "days/2026-12-27/journal.mp3",
+   "data": "days/2026-12-27/day.json",
+   "duration": 330,
+   "words": [
+    "days/2026-12-27/words/v_5b29183b8ab5.mp3",
+    "days/2026-12-27/words/v_88a13b3805b5.mp3",
+    "days/2026-12-27/words/v_c98743f3dfa8.mp3",
+    "days/2026-12-27/words/v_8c20010ca724.mp3",
+    "days/2026-12-27/words/v_724f425786e7.mp3",
+    "days/2026-12-27/words/v_acc304f646c8.mp3",
+    "days/2026-12-27/words/v_cac5f48b1212.mp3",
+    "days/2026-12-27/words/v_56bf59a2971a.mp3",
+    "days/2026-12-27/words/v_564636120657.mp3",
+    "days/2026-12-27/words/v_525256c2b080.mp3",
+    "days/2026-12-27/words/v_5b2a07fad739.mp3",
+    "days/2026-12-27/words/v_5e9c0c4eef3e.mp3",
+    "days/2026-12-27/words/v_6fe234f24790.mp3",
+    "days/2026-12-27/words/v_aa8732add257.mp3",
+    "days/2026-12-27/words/v_b5ba0f69b527.mp3",
+    "days/2026-12-27/words/v_a1f8cdec8ba3.mp3",
+    "days/2026-12-27/words/v_2693f35a35df.mp3",
+    "days/2026-12-27/words/v_30356efd799a.mp3",
+    "days/2026-12-27/words/v_908b85a7ea0f.mp3",
+    "days/2026-12-27/words/v_25d2925ed1d8.mp3"
+   ]
+  },
   {
    "date": "2026-12-26",
    "title": "The King's warning, a delivery strike, and smoky fireplaces",
