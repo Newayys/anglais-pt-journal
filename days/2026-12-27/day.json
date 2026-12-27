@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-27",
+  "title": "Data centre rebels, a volcano wakes, and the slang of 2026",
+  "intro": "Good morning, and welcome to your English news briefing for Sunday the twenty-seventh of December. Five stories today: Europeans who stopped data centres, the youth slang of the year, Japan agreeing to pay more for American troops, a swarm of earthquakes near Naples, and deadly floods in Ecuador.",
+  "outro": "That's all for today. Choose one story and give your opinion out loud for one minute. Enjoy your Sunday.",
+  "items": [
+    {
+      "id": "2026-12-27-1",
+      "theme": "tech",
+      "title": "Ordinary Europeans who stopped data centres",
+      "text": "Artificial intelligence needs huge data centres, and they use a lot of electricity, water and land. In two thousand and twenty-six, local people across Europe started to say no. According to one monitoring group, more than seventy projects were rejected or restricted in the first four months of the year alone, more than in the whole of the previous year.\n\nIn France, a citizens' group near Valence got the permit for an AI supercomputer suspended, because no environmental study had been carried out. In Finland, regulators halted work at two Google sites after more than three hundred hectares of forest were cleared. In Italy, around three hundred protesters helped block a plant on farmland near Brescia.\n\nIn Ireland and Germany too, residents used appeals and petitions to stop projects. The message is clear: the digital economy cannot simply ignore the communities that host it.",
+      "sources": [
+        [
+          "Euronews, 26 Dec 2026",
+          "https://www.euronews.com/2026/12/26/meet-the-europeans-who-brought-data-centre-plans-to-a-halt-in-2026"
+        ]
+      ],
+      "vocab": [
+        { "en": "a data centre", "fr": "un centre de données" },
+        { "en": "to halt", "fr": "arrêter, stopper" },
+        { "en": "a petition", "fr": "une pétition" },
+        { "en": "farmland", "fr": "des terres agricoles" }
+      ],
+      "quiz": {
+        "q": "Why was the French supercomputer project suspended?",
+        "options": [
+          "It had no environmental impact study",
+          "It used foreign chips",
+          "Google withdrew its money"
+        ],
+        "answer": 0
+      },
+      "react": "Should local residents have the right to block data centres that the AI economy needs?"
+    },
+    {
+      "id": "2026-12-27-2",
+      "theme": "social",
+      "title": "Aura farming and the youth slang of 2026",
+      "text": "Every year, teenagers invent new words, but in two thousand and twenty-six slang moved faster than ever, driven by TikTok and video games. A term that sounds fresh in January can feel old by the autumn.\n\nThe expression of the year is probably aura farming. In video games, to farm means to repeat an action to collect resources. Your aura is your presence or your vibe. So aura farming means doing something, or posting a carefully planned photo, just to look cool and gain prestige.\n\nOther words come straight from gaming. Calling someone an NPC, a non-playable character, suggests they live on autopilot and follow trends without thinking. A beige flag is a harmless but slightly boring habit, somewhere between a red flag and a green flag. And six seven, which comes from an American rap song, means almost nothing at all, yet even Pope Leo the Fourteenth made the gesture this year.",
+      "sources": [
+        [
+          "Euronews, 26 Dec 2026",
+          "https://www.euronews.com/2026/12/26/from-six-seven-to-aura-farming-the-youth-slang-defining-2026"
+        ]
+      ],
+      "vocab": [
+        { "en": "slang", "fr": "l'argot" },
+        { "en": "a trend", "fr": "une tendance, une mode" },
+        { "en": "harmless", "fr": "inoffensif" },
+        { "en": "on autopilot", "fr": "en pilote automatique, machinalement" }
+      ],
+      "quiz": {
+        "q": "What does 'aura farming' mean?",
+        "options": [
+          "Growing vegetables in a city",
+          "Doing something just to look cool",
+          "Playing video games all night"
+        ],
+        "answer": 1
+      },
+      "react": "Do social networks make language richer or poorer?"
+    },
+    {
+      "id": "2026-12-27-3",
+      "theme": "usa",
+      "title": "Japan agrees to pay more for American troops",
+      "text": "Donald Trump has long told America's allies to pay more for their own defence. Japan is now giving in. Tokyo says it has reached an understanding with Washington to raise its payments for hosting American forces by about fifty-seven per cent.\n\nUnder the deal, Japan would pay up to one point six six trillion yen, around nine and a half billion euros, over the five years from two thousand and twenty-seven. The money would pay for upgraded facilities, training equipment, the salaries of more than twenty-five thousand local staff, and a new command centre. According to Japanese media, Washington first asked for more than three trillion yen.\n\nAbout fifty-five thousand American service members are based in Japan. Foreign Minister Toshimitsu Motegi said the agreement would guarantee a stable American presence, which he called necessary for peace in the Indo-Pacific region. Parliament is expected to vote on it next year.",
+      "sources": [
+        [
+          "Euronews, 26 Dec 2026",
+          "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
+        ]
+      ],
+      "vocab": [
+        { "en": "an ally", "fr": "un allié" },
+        { "en": "to host", "fr": "accueillir, héberger" },
+        { "en": "to give in", "fr": "céder" },
+        { "en": "a service member", "fr": "un militaire" }
+      ],
+      "quiz": {
+        "q": "By roughly how much will Japan increase its payments?",
+        "options": [
+          "Fifteen per cent",
+          "Fifty-seven per cent",
+          "Three hundred per cent"
+        ],
+        "answer": 1
+      },
+      "react": "Is it fair for the United States to ask its allies to pay for American bases?"
+    },
+    {
+      "id": "2026-12-27-4",
+      "theme": "espace",
+      "title": "A swarm of earthquakes near Naples",
+      "text": "Just west of Naples lies one of the most dangerous volcanic areas in Europe, the Phlegraean Fields. Just before Christmas, Italian scientists recorded one hundred and twenty-seven earthquakes there in less than seventeen hours. The strongest, of magnitude four, struck near the town of Pozzuoli and was felt in several districts of Naples.\n\nThe ground in the area is also rising faster. Since mid-November, it has gone up by about fifteen millimetres a month, compared with ten to twelve before. Scientists explain that hot fluids underground push on the rocks, which then crack along faults.\n\nExperts insist that this does not necessarily mean that magma is rising or that an eruption is coming. The alert level remains yellow. Still, the system is clearly out of balance, and the last eruption, in fifteen thirty-eight, created a whole new hill, Monte Nuovo, whose name simply means new mountain.",
+      "sources": [
+        [
+          "Euronews, 26 Dec 2026",
+          "https://www.euronews.com/2026/12/26/phlegraean-fields-swarm-127-earthquakes-in-under-17-hours-near-naples"
+        ]
+      ],
+      "vocab": [
+        { "en": "an earthquake", "fr": "un tremblement de terre, un séisme" },
+        { "en": "an eruption", "fr": "une éruption" },
+        { "en": "a fault", "fr": "une faille" },
+        { "en": "to strike", "fr": "frapper, se produire" }
+      ],
+      "quiz": {
+        "q": "What colour is the alert level at the Phlegraean Fields?",
+        "options": [
+          "Green",
+          "Yellow",
+          "Red"
+        ],
+        "answer": 1
+      },
+      "react": "Should people be allowed to keep living in areas threatened by a volcano?"
+    },
+    {
+      "id": "2026-12-27-5",
+      "theme": "climat",
+      "title": "El Niño brings deadly floods to Ecuador",
+      "text": "South America is suffering from the most intense El Niño since records began in nineteen fifty, according to the World Meteorological Organization. This natural climate pattern warms the Pacific Ocean and brings extreme rain to the west coast of the continent.\n\nIn Ecuador, floods and landslides that began on Christmas Day have killed at least seventeen people. The worst damage is in the coastal province of Esmeraldas, where mud destroyed homes and buried residents. Rescue teams are searching, temporary shelters have opened, and the state oil company has stopped work at the country's largest refinery. President Daniel Noboa had already declared a state of emergency earlier this month.\n\nNeighbouring countries are also hit. In Peru, a mudslide killed at least seventy-three people this week, and in Paraguay heavy rain has caused twenty-eight deaths since early December. In Asunción, the Paraguay River has reached a record level and flooded the port.",
+      "sources": [
+        [
+          "Euronews, 26 Dec 2026",
+          "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+        ]
+      ],
+      "vocab": [
+        { "en": "a landslide", "fr": "un glissement de terrain" },
+        { "en": "a shelter", "fr": "un abri, un refuge" },
+        { "en": "to bury", "fr": "ensevelir, enterrer" },
+        { "en": "a state of emergency", "fr": "un état d'urgence" }
+      ],
+      "quiz": {
+        "q": "Which Ecuadorian province was hit hardest?",
+        "options": [
+          "Esmeraldas",
+          "Huancavelica",
+          "Asunción"
+        ],
+        "answer": 0
+      },
+      "react": "Should rich countries help poorer ones cope with extreme weather?"
+    }
+  ]
+}
