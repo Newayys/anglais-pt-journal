@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "days": [
+  {
+   "date": "2026-12-28",
+   "title": "Hackers, kidults and a broken space station",
+   "themes": [
+    "tech",
+    "usa",
+    "espace",
+    "societe",
+    "uk"
+   ],
+   "audio": "days/2026-12-28/journal.mp3",
+   "data": "days/2026-12-28/day.json",
+   "duration": 327,
+   "words": [
+    "days/2026-12-28/words/v_c82c12a4dfbc.mp3",
+    "days/2026-12-28/words/v_39b022be2873.mp3",
+    "days/2026-12-28/words/v_7a0cc44b549e.mp3",
+    "days/2026-12-28/words/v_90df2eaa8a0d.mp3",
+    "days/2026-12-28/words/v_8dc0956bafec.mp3",
+    "days/2026-12-28/words/v_135f2e2a2d10.mp3",
+    "days/2026-12-28/words/v_5d8becaa3615.mp3",
+    "days/2026-12-28/words/v_adcd7c610401.mp3",
+    "days/2026-12-28/words/v_2ffd2badd8f5.mp3",
+    "days/2026-12-28/words/v_07f0c8389f6b.mp3",
+    "days/2026-12-28/words/v_6cca231af9da.mp3",
+    "days/2026-12-28/words/v_8e2d71bad42a.mp3",
+    "days/2026-12-28/words/v_485dcf839be0.mp3",
+    "days/2026-12-28/words/v_cfb18e81efbd.mp3",
+    "days/2026-12-28/words/v_f80ded1b138b.mp3",
+    "days/2026-12-28/words/v_a46d8760cdee.mp3",
+    "days/2026-12-28/words/v_7f724cfff46c.mp3",
+    "days/2026-12-28/words/v_62a3b9968620.mp3",
+    "days/2026-12-28/words/v_d5fe6acacfc8.mp3",
+    "days/2026-12-28/words/v_2a3997559116.mp3"
+   ]
+  },
   {
    "date": "2026-12-27",
    "title": "Data centre rebels, a volcano wakes, and the slang of 2026",
