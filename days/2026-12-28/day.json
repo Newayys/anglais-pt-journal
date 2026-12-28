@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-28",
+  "title": "Hackers, kidults and a broken space station",
+  "intro": "Good morning, and welcome to your English news briefing for Monday the twenty-eighth of December. Five stories today: a cyberattack on a big British phone company, Donald Trump's plan to stop money transfers to Somalia, a repair mission outside the space station, adults who buy toys to fight stress, and why you should spend your Christmas gift card soon.",
+  "outro": "That's all for today. Pick one story and give your opinion out loud for one minute. Have a good week.",
+  "items": [
+    {
+      "id": "2026-12-28-1",
+      "theme": "tech",
+      "title": "A cyberattack hits a big British phone company",
+      "text": "VodafoneThree, the mobile operator created when Vodafone merged with Three, has admitted that hackers got into parts of its digital systems. The company spotted the unauthorised access on the twenty-second of December and took the affected services offline. It says limited information about some customers was accessed, but phone calls and data were never disrupted. The firm has about twenty-eight million customers, and those affected were warned by email.\n\nThe attack comes at the end of a very bad year. Figures from the Information Commissioner's Office suggest Britain is heading for its worst year ever for cyberattacks. Sainsbury's, ASOS, New Look and even a government department have all been targeted.\n\nThe head of the National Cyber Security Centre has warned that artificial intelligence will make things worse. By two thousand and twenty-eight, he expects AI-powered attacks on critical infrastructure, launched by criminals or by states such as China and Russia.",
+      "sources": [
+        [
+          "Euronews, 27 Dec 2026",
+          "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a breach",
+          "fr": "une faille, une intrusion"
+        },
+        {
+          "en": "unauthorised access",
+          "fr": "un accès non autorisé"
+        },
+        {
+          "en": "critical infrastructure",
+          "fr": "les infrastructures vitales"
+        },
+        {
+          "en": "to take offline",
+          "fr": "mettre hors ligne"
+        }
+      ],
+      "quiz": {
+        "q": "What does the head of the National Cyber Security Centre expect by 2028?",
+        "options": [
+          "The end of ransomware",
+          "AI-powered attacks on critical infrastructure",
+          "A ban on mobile phone mergers"
+        ],
+        "answer": 1
+      },
+      "react": "Should companies be fined when hackers steal their customers' data?"
+    },
+    {
+      "id": "2026-12-28-2",
+      "theme": "usa",
+      "title": "Trump wants to stop money transfers to Somalia",
+      "text": "Many immigrants send part of their wages back to their families at home. These payments, called remittances, are a lifeline for poor countries. On Sunday, President Donald Trump said he would sign an executive order banning remittances from the United States to Somalia. He claims the money often ends up in the hands of criminals and terrorists.\n\nThe announcement comes about a week after his administration tried to deport more than four thousand Somali refugees, a move that a judge has temporarily blocked. Trump has repeatedly insulted Somali immigrants, saying they do not belong in America. He often points to a large benefits fraud case in which some Somalis were charged.\n\nSomali-Americans, many of whom live in Minnesota, say they are being unfairly singled out. They also criticise the president's repeated calls for more white immigrants from European countries.",
+      "sources": [
+        [
+          "Euronews, 27 Dec 2026",
+          "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a remittance",
+          "fr": "un transfert de fonds (des émigrés)"
+        },
+        {
+          "en": "an executive order",
+          "fr": "un décret présidentiel"
+        },
+        {
+          "en": "to single out",
+          "fr": "cibler, montrer du doigt"
+        },
+        {
+          "en": "a lifeline",
+          "fr": "une bouée de sauvetage"
+        }
+      ],
+      "quiz": {
+        "q": "What happened to the plan to deport Somali refugees?",
+        "options": [
+          "A judge temporarily blocked it",
+          "Congress approved it",
+          "Somalia refused to take them"
+        ],
+        "answer": 0
+      },
+      "react": "Is it fair to punish a whole community because of crimes committed by a few of its members?"
+    },
+    {
+      "id": "2026-12-28-3",
+      "theme": "espace",
+      "title": "Astronauts repair the space station's cooling system",
+      "text": "On Sunday, two astronauts stepped outside the International Space Station for the second time in four days. NASA's Anil Menon and Joshua Kutryk of the Canadian Space Agency are trying to fix one of the station's two external cooling loops, which keep the temperature on board under control. The loop shut down unexpectedly on the twenty-first of December.\n\nTheir first spacewalk, on Christmas Eve, lasted six hours and twenty minutes, but a stuck clamp stopped them from finishing the job. This time, the plan was to remove the failed pump, disconnect its fluid lines and, if possible, install a spare. A third spacewalk may be needed on the twenty-ninth of December.\n\nThe repair is a reminder that the station is ageing. Humans have lived on board without a break since November two thousand, and maintenance is becoming a bigger part of the astronauts' work.",
+      "sources": [
+        [
+          "Euronews, 27 Dec 2026",
+          "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a spacewalk",
+          "fr": "une sortie dans l'espace"
+        },
+        {
+          "en": "a cooling loop",
+          "fr": "un circuit de refroidissement"
+        },
+        {
+          "en": "a spare part",
+          "fr": "une pièce de rechange"
+        },
+        {
+          "en": "stuck",
+          "fr": "coincé, bloqué"
+        }
+      ],
+      "quiz": {
+        "q": "Why did the first spacewalk not finish the repair?",
+        "options": [
+          "A solar storm",
+          "A stuck clamp",
+          "An astronaut fell ill"
+        ],
+        "answer": 1
+      },
+      "react": "Is it still worth spending billions on the International Space Station, or should the money go elsewhere?"
+    },
+    {
+      "id": "2026-12-28-4",
+      "theme": "societe",
+      "title": "Why stressed adults are buying toys",
+      "text": "Toys are no longer just for children. In Britain, sales of toys to people aged twelve and over rose by twenty-two per cent in the first half of two thousand and twenty-six, more than twice the growth for younger children. Building sets grew fastest. These adult fans are often called kidults, and in an American poll, more than half of adults described play as a main form of self-care.\n\nTwo researchers from Kingston University explain that not all play helps in the same way. Collecting gives people a feeling of control, but open-ended play, like building without instructions or painting without a plan, teaches us to accept uncertainty. In one experiment, adults who could handle toy animals solved a puzzle far more often than those using a tablet.\n\nThere is a catch, though: about ninety per cent of toys contain plastic. The authors suggest swapping sets or making things from household materials instead.",
+      "sources": [
+        [
+          "The Conversation, 27 Dec 2026",
+          "https://theconversation.com/stressed-adults-are-turning-to-toys-heres-the-type-of-play-that-actually-helps-according-to-research-298667"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a kidult",
+          "fr": "un adulte qui garde des goûts d'enfant"
+        },
+        {
+          "en": "self-care",
+          "fr": "le soin de soi"
+        },
+        {
+          "en": "open-ended",
+          "fr": "ouvert, sans but fixé"
+        },
+        {
+          "en": "uncertainty",
+          "fr": "l'incertitude"
+        }
+      ],
+      "quiz": {
+        "q": "Which type of play helps people accept uncertainty, according to the researchers?",
+        "options": [
+          "Collecting rare items",
+          "Open-ended play without instructions",
+          "Video games with clear rules"
+        ],
+        "answer": 1
+      },
+      "react": "Do you think adults need more time to play, and what kind of play would you choose?"
+    },
+    {
+      "id": "2026-12-28-5",
+      "theme": "uk",
+      "title": "Spend your Christmas gift card quickly",
+      "text": "Gift cards are a popular Christmas present, but an accounting expert from the University of Huddersfield says you should use them soon. For shops, they work like an interest-free loan: the customer pays now and the shop delivers later, sometimes never. Unspent balances, known as breakage, can become pure profit. Starbucks alone reported two hundred and twenty-two million dollars of breakage revenue in its latest annual report.\n\nThere are risks for consumers too. Inflation slowly reduces what a card can buy, and if a retailer goes bankrupt, card holders are usually at the back of the queue to get their money. In Britain, there is no legal minimum period before a gift card expires.\n\nIreland, by contrast, has required most gift vouchers to stay valid for at least five years since two thousand and nineteen. The author argues that the UK should follow, and that shops should send reminders before cards expire.",
+      "sources": [
+        [
+          "The Conversation, 27 Dec 2026",
+          "https://theconversation.com/did-you-get-a-gift-card-for-christmas-you-should-spend-it-sooner-rather-than-later-299035"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a gift card",
+          "fr": "une carte cadeau"
+        },
+        {
+          "en": "to expire",
+          "fr": "expirer"
+        },
+        {
+          "en": "interest-free",
+          "fr": "sans intérêts"
+        },
+        {
+          "en": "to go bankrupt",
+          "fr": "faire faillite"
+        }
+      ],
+      "quiz": {
+        "q": "Which country requires most gift vouchers to stay valid for at least five years?",
+        "options": [
+          "The United Kingdom",
+          "The United States",
+          "Ireland"
+        ],
+        "answer": 2
+      },
+      "react": "Is a gift card a thoughtful present, or just a lazy way to give money?"
+    }
+  ]
+}
