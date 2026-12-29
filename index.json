@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "days": [
+  {
+   "date": "2026-12-29",
+   "title": "Strikes on Cuba, a demon's head and the Twixmas blur",
+   "themes": [
+    "usa",
+    "uk",
+    "tech",
+    "societe",
+    "espace"
+   ],
+   "audio": "days/2026-12-29/journal.mp3",
+   "data": "days/2026-12-29/day.json",
+   "duration": 329,
+   "words": [
+    "days/2026-12-29/words/v_5ea0a4e4c90f.mp3",
+    "days/2026-12-29/words/v_31c5eee744b6.mp3",
+    "days/2026-12-29/words/v_9561696e5ba8.mp3",
+    "days/2026-12-29/words/v_414c19435970.mp3",
+    "days/2026-12-29/words/v_9dba52509539.mp3",
+    "days/2026-12-29/words/v_cc7730cd802c.mp3",
+    "days/2026-12-29/words/v_2e0a95e1656e.mp3",
+    "days/2026-12-29/words/v_c2061a45cba6.mp3",
+    "days/2026-12-29/words/v_08765fb1291f.mp3",
+    "days/2026-12-29/words/v_f6e7ef1e6a07.mp3",
+    "days/2026-12-29/words/v_8f2cbba397a4.mp3",
+    "days/2026-12-29/words/v_19912115ef7d.mp3",
+    "days/2026-12-29/words/v_2cf928b316af.mp3",
+    "days/2026-12-29/words/v_6167795cb797.mp3",
+    "days/2026-12-29/words/v_50411192b249.mp3",
+    "days/2026-12-29/words/v_016579878779.mp3",
+    "days/2026-12-29/words/v_336492043f92.mp3",
+    "days/2026-12-29/words/v_9d221464212a.mp3",
+    "days/2026-12-29/words/v_4542b0fc7e82.mp3",
+    "days/2026-12-29/words/v_dc528ca13f5d.mp3"
+   ]
+  },
   {
    "date": "2026-12-28",
    "title": "Hackers, kidults and a broken space station",
