@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-29",
+  "title": "Strikes on Cuba, a demon's head and the Twixmas blur",
+  "intro": "Good morning, and welcome to your English news briefing for Tuesday the twenty-ninth of December. Five stories today: American strikes on Cuba, an ancient demon's head seized at Heathrow airport, how artificial intelligence is making cybersecurity firms rich, a ninety-year-old woman facing eviction in Lisbon, and why nobody knows what day it is between Christmas and New Year.",
+  "outro": "That's all for today. Choose one story and react out loud for one minute. See you tomorrow.",
+  "items": [
+    {
+      "id": "2026-12-29-1",
+      "theme": "usa",
+      "title": "The United States strikes Cuba",
+      "text": "In the early hours of Monday, the United States bombed military sites in Havana, the Cuban capital. Donald Trump said the targets were linked to a drone and missile programme that threatened America, and he claimed that Cuba had served as a base for foreign powers for years. Cuba rejected the accusations and said Washington wanted to drag it into another war.\n\nThe strikes follow weeks of military build-up around the island and a tighter embargo that has cut Cuba off from Venezuelan fuel. Aid groups already report widespread hunger. Some experts think the attack is a way to push Cuba's leaders into exile, as Washington has demanded.\n\nIn Europe, Ursula von der Leyen called for maximum restraint, and António Costa questioned whether the strikes respected international law. A historian writing in The Conversation warns that a collapse of the regime could trigger civil war or a new wave of refugees.",
+      "sources": [
+        [
+          "The Conversation, 28 Dec 2026",
+          "https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638"
+        ],
+        [
+          "Euronews, 28 Dec 2026",
+          "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a strike",
+          "fr": "une frappe"
+        },
+        {
+          "en": "a build-up",
+          "fr": "une montée en puissance, un renforcement"
+        },
+        {
+          "en": "restraint",
+          "fr": "la retenue"
+        },
+        {
+          "en": "regime change",
+          "fr": "un changement de régime"
+        }
+      ],
+      "quiz": {
+        "q": "What reason did Donald Trump give for the strikes?",
+        "options": [
+          "Cuba had refused a trade deal",
+          "Cuba had a drone and missile programme threatening America",
+          "Cuba had arrested American tourists"
+        ],
+        "answer": 1
+      },
+      "react": "Is a country ever justified in attacking another one to remove a possible threat?"
+    },
+    {
+      "id": "2026-12-29-2",
+      "theme": "uk",
+      "title": "An ancient demon's head seized at Heathrow",
+      "text": "British customs officers have revealed an unusual catch. At Heathrow airport, they stopped a passenger flying to Dubai and found a small stone head in his luggage. Experts from the British Museum identified it as Pazuzu, a demon from ancient Mesopotamia, carved between eight hundred and five hundred years before Christ. It is worth around one hundred and twenty thousand euros.\n\nPazuzu was feared as the king of the wind demons, but people also wore his image as a lucky charm against other evil spirits. Film fans may recognise him: he inspired the demon in the nineteen seventy-three horror film The Exorcist. A second object in the suitcase, a stone boat, turned out to be a clever fake.\n\nThe UK Border Force says criminals treat history as a commodity. According to UNESCO, the illegal trade in antiquities helps to fund money laundering, tax evasion and even terrorism.",
+      "sources": [
+        [
+          "Euronews, 28 Dec 2026",
+          "https://www.euronews.com/2026/12/28/uk-border-force-seizes-2500-year-old-statue-head-of-demon-pazuzu-that-inspired-the-exorcis"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "to seize",
+          "fr": "saisir, confisquer"
+        },
+        {
+          "en": "an artefact",
+          "fr": "un objet ancien, un artefact"
+        },
+        {
+          "en": "a lucky charm",
+          "fr": "un porte-bonheur"
+        },
+        {
+          "en": "money laundering",
+          "fr": "le blanchiment d'argent"
+        }
+      ],
+      "quiz": {
+        "q": "Which famous film did Pazuzu inspire?",
+        "options": [
+          "The Exorcist",
+          "Jaws",
+          "The Mummy"
+        ],
+        "answer": 0
+      },
+      "react": "Should museums return ancient objects to the countries they came from?"
+    },
+    {
+      "id": "2026-12-29-3",
+      "theme": "tech",
+      "title": "AI makes cybersecurity firms boom",
+      "text": "Many investors expected artificial intelligence to hurt software companies. Instead, one corner of the sector is booming: cybersecurity. The reason is simple. AI helps hackers find and exploit weaknesses faster and more cheaply, so businesses must spend more to defend themselves. Europe's cybersecurity agency says the time between discovering a flaw and using it in an attack is close to zero.\n\nThe threat is real. European banks reported ninety cyber incidents to the European Central Bank this year, twice as many as the year before. An analyst at Bank of America expects the global cybersecurity market to almost double by two thousand and thirty.\n\nInvestors have noticed. A major index of American cybersecurity shares rose by sixty-seven per cent in two thousand and twenty-six. In Europe, the Swedish company Yubico, which makes physical keys to log in safely, saw its orders jump by eighty-eight per cent in one quarter.",
+      "sources": [
+        [
+          "Euronews, 28 Dec 2026",
+          "https://www.euronews.com/2026/12/28/europes-unexpected-ai-winners-3-cybersecurity-stocks-that-soared-by-up-to-288"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "to exploit a flaw",
+          "fr": "exploiter une faille"
+        },
+        {
+          "en": "a share",
+          "fr": "une action (en Bourse)"
+        },
+        {
+          "en": "to boom",
+          "fr": "être en plein essor"
+        },
+        {
+          "en": "an order",
+          "fr": "une commande"
+        }
+      ],
+      "quiz": {
+        "q": "Why is AI good for cybersecurity companies?",
+        "options": [
+          "It replaces their employees",
+          "It makes attacks faster and cheaper, so firms spend more on defence",
+          "It is banned in Europe"
+        ],
+        "answer": 1
+      },
+      "react": "Does artificial intelligence make the internet more dangerous or safer?"
+    },
+    {
+      "id": "2026-12-29-4",
+      "theme": "societe",
+      "title": "A ninety-year-old faces eviction in Lisbon",
+      "text": "In Portugal, the case of a ninety-year-old woman has caused anger. Ilarina do Rosário Querub has lived in the same Lisbon flat for sixty-four years. After her husband died in two thousand and twenty-three, the landlord said the rental contract had ended and asked her to leave. She stayed, and a court ruled against her, ordering her to pay over twelve thousand euros in compensation.\n\nHer situation shows how hard housing has become. Her pension is about seven hundred and seventy euros a month, and her rent costs almost exactly the same amount. She also suffers from cancer. A recent law was supposed to protect tenants over sixty-five, but it did not cover her case.\n\nThe housing ministry says it is following the case, and the city council is looking for a solution. Housing groups have planned demonstrations in Lisbon and Porto for the thirtieth of December.",
+      "sources": [
+        [
+          "Euronews, 28 Dec 2026",
+          "https://www.euronews.com/2026/12/28/outcry-as-90-year-old-faces-eviction-from-lisbon-home-where-she-has-lived-for-over-60-year"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "an eviction",
+          "fr": "une expulsion (d'un logement)"
+        },
+        {
+          "en": "a landlord",
+          "fr": "un propriétaire bailleur"
+        },
+        {
+          "en": "a tenant",
+          "fr": "un locataire"
+        },
+        {
+          "en": "the housing crisis",
+          "fr": "la crise du logement"
+        }
+      ],
+      "quiz": {
+        "q": "How long has the woman lived in her Lisbon flat?",
+        "options": [
+          "Twenty years",
+          "Sixty-four years",
+          "Ninety years"
+        ],
+        "answer": 1
+      },
+      "react": "Should the law protect elderly tenants even when it costs landlords money?"
+    },
+    {
+      "id": "2026-12-29-5",
+      "theme": "espace",
+      "title": "Why nobody knows what day it is",
+      "text": "Between Christmas and New Year, a period some British people call Twixmas, many of us lose track of the days. Michelle Spear, a professor of anatomy at the University of Bristol, explains the science behind it.\n\nFirst, our days have a personality. Monday feels like a fresh start and Friday like the gateway to the weekend, but during the holidays those landmarks disappear. One study found that people got the day wrong in about thirty-eight per cent of answers in a normal week, and in more than half of them during a bank holiday week.\n\nSecond, our body clock, a small group of neurons in the brain, relies on daylight and regular habits. Late nights, lie-ins and irregular meals push it out of rhythm. Finally, the hippocampus stores memories as episodes separated by events such as going to work. When every day looks the same, it becomes hard to place events in order.",
+      "sources": [
+        [
+          "The Conversation, 28 Dec 2026",
+          "https://theconversation.com/what-day-is-it-the-science-of-losing-track-of-time-between-christmas-and-new-year-297773"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "to lose track of time",
+          "fr": "perdre la notion du temps"
+        },
+        {
+          "en": "the body clock",
+          "fr": "l'horloge biologique"
+        },
+        {
+          "en": "a lie-in",
+          "fr": "une grasse matinée"
+        },
+        {
+          "en": "a landmark",
+          "fr": "un repère"
+        }
+      ],
+      "quiz": {
+        "q": "How often did people get the day wrong during a bank holiday week?",
+        "options": [
+          "In about ten per cent of answers",
+          "In more than half of answers",
+          "Never"
+        ],
+        "answer": 1
+      },
+      "react": "Do you think routines are good for students, or do we need breaks without any schedule?"
+    }
+  ]
+}
