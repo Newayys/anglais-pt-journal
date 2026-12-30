@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-30",
+  "title": "Phone snubbing, AI money and Emily in Paris",
+  "intro": "Good morning, and welcome to your English news briefing for Wednesday the thirtieth of December. Five stories today: why we ignore people for our phones, whether you should let an AI invest your money, how Apple became worth more than Europe's biggest companies, Dutch fireworks fans crossing into Germany, and why France is thanking the series Emily in Paris.",
+  "outro": "That's all for today. Pick one story and give your opinion out loud for one minute. See you tomorrow.",
+  "items": [
+    {
+      "id": "2026-12-30-1",
+      "theme": "social",
+      "title": "Why we ignore people for our phones",
+      "text": "Most of us have done it: we are sitting with a friend or a partner, and we pick up our phone instead of listening. Psychologists call this habit \"phubbing\", a mix of the words phone and snubbing. Claire Hart, a psychologist at the University of Southampton, argues that it is not simply bad manners.\n\nIn a new study, she and her colleagues surveyed two hundred and thirteen adults. People who felt anxious and insecure in their relationships were more likely to phub others, and also to feel phubbed. So were people who cared a lot about money and possessions. Hart compares the phone to a snack: we reach for it when we are bored, stressed or need comfort and approval.\n\nShe admits the study cannot prove cause and effect. But her advice is simple: next time you grab your phone in company, ask yourself what you are really looking for.",
+      "sources": [
+        [
+          "The Conversation, 29 Dec 2026",
+          "https://theconversation.com/why-do-we-ignore-the-people-right-in-front-of-us-to-look-at-our-phones-297722"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "to snub someone",
+          "fr": "snober, ignorer quelqu'un"
+        },
+        {
+          "en": "insecure",
+          "fr": "qui manque d'assurance"
+        },
+        {
+          "en": "approval",
+          "fr": "l'approbation"
+        },
+        {
+          "en": "in company",
+          "fr": "en présence d'autres personnes"
+        }
+      ],
+      "quiz": {
+        "q": "According to Claire Hart, why do we reach for our phones?",
+        "options": [
+          "Because we need comfort, approval or distraction",
+          "Because phones are cheaper than before",
+          "Because our friends ask us to"
+        ],
+        "answer": 0
+      },
+      "react": "Do you think phones are damaging our relationships with the people around us?"
+    },
+    {
+      "id": "2026-12-30-2",
+      "theme": "tech",
+      "title": "Would you let an AI invest your money?",
+      "text": "Artificial intelligence agents are programs that can act for you, for example by paying bills or buying shares. A survey ordered by Britain's financial regulator, the Financial Conduct Authority, found that one adult in eight would let such an agent invest their money without checking each decision. Among eighteen to twenty-four-year-olds, thirty per cent have already used a personal AI agent.\n\nBut who pays when the machine gets it wrong? If the agent buys what you asked for and the price falls, the loss is generally yours. If it ignores your instructions, you may be able to claim compensation. Many people have no idea: nearly a third expect no protection at all.\n\nThe law has not caught up. New European payment rules will not apply before twenty twenty-eight, and some British banks, such as HSBC, now forbid customers to let agents use their accounts. The regulator's advice: \"Don't become a passenger with your money.\"",
+      "sources": [
+        [
+          "Euronews, 29 Dec 2026",
+          "https://www.euronews.com/2026/12/29/would-you-trust-ai-to-invest-your-money-heres-who-pays-if-it-makes-a-mistake"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a regulator",
+          "fr": "une autorité de régulation"
+        },
+        {
+          "en": "shares",
+          "fr": "des actions (en Bourse)"
+        },
+        {
+          "en": "compensation",
+          "fr": "une indemnisation"
+        },
+        {
+          "en": "to catch up",
+          "fr": "rattraper son retard"
+        }
+      ],
+      "quiz": {
+        "q": "What does the British regulator advise?",
+        "options": [
+          "Let AI agents decide everything",
+          "Don't become a passenger with your money",
+          "Never use a bank again"
+        ],
+        "answer": 1
+      },
+      "react": "Would you trust an artificial intelligence to manage your money? Why or why not?"
+    },
+    {
+      "id": "2026-12-30-3",
+      "theme": "usa",
+      "title": "Apple is worth more than Europe's giants",
+      "text": "A new ranking by the consulting firm EY shows how far Europe has fallen behind the United States. Apple, the world's most valuable listed company, is now worth about five trillion dollars. That is more than all sixteen European companies in the global top one hundred put together.\n\nAmerican firms hold nine of the top ten places and sixty-four of the top one hundred. Two newcomers, SpaceX and Anthropic, joined the top ten after entering the stock market this year. In two thousand and seven, Europe had forty-six companies in the ranking; today it has only sixteen. The most valuable European firm, the Dutch chipmaker ASML, is worth around five hundred and nineteen billion dollars.\n\nTechnology now represents more than half of the total value. To catch up, experts say Europe needs cheaper energy, less red tape and a real capital markets union, so that its savings stop flowing to American tech giants.",
+      "sources": [
+        [
+          "Euronews, 29 Dec 2026",
+          "https://www.euronews.com/2026/12/29/worlds-most-valuable-companies-how-does-europe-compare-with-the-us"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a listed company",
+          "fr": "une entreprise cotée en Bourse"
+        },
+        {
+          "en": "a trillion",
+          "fr": "mille milliards"
+        },
+        {
+          "en": "red tape",
+          "fr": "la paperasserie, la bureaucratie"
+        },
+        {
+          "en": "to fall behind",
+          "fr": "prendre du retard"
+        }
+      ],
+      "quiz": {
+        "q": "How many European companies are in the global top one hundred?",
+        "options": [
+          "Forty-six",
+          "Sixty-four",
+          "Sixteen"
+        ],
+        "answer": 2
+      },
+      "react": "Should Europe try to create its own tech giants, or is that a lost battle?"
+    },
+    {
+      "id": "2026-12-30-4",
+      "theme": "societe",
+      "title": "Dutch fireworks fans cross into Germany",
+      "text": "Since August, the Netherlands has banned the purchase, possession and use of most consumer fireworks. The government wants to reduce injuries, fires and attacks on emergency workers: last New Year's Eve, one thousand two hundred and thirty-nine people were treated for firework injuries.\n\nBut many Dutch people refuse to give up the tradition. As soon as sales opened in Germany on Tuesday, queues formed outside shops near the border, some even before midnight. Shop owners expect a wave of \"fireworks tourism\". Dutch police are checking cars and seized about six hundred kilos of fireworks in a single province on Tuesday morning.\n\nGermany is having the same debate. Critics point to injuries, frightened pets and wildlife, and pollution: fireworks release more than two thousand tonnes of fine particles a year in the country, mostly on New Year's Eve. There is no European rule, so each country decides for itself.",
+      "sources": [
+        [
+          "Euronews, 29 Dec 2026",
+          "https://www.euronews.com/2026/12/29/dutch-shoppers-cross-german-border-to-buy-fireworks-despite-nationwide-ban"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "to ban",
+          "fr": "interdire"
+        },
+        {
+          "en": "to seize",
+          "fr": "saisir, confisquer"
+        },
+        {
+          "en": "a queue",
+          "fr": "une file d'attente"
+        },
+        {
+          "en": "fine particles",
+          "fr": "les particules fines"
+        }
+      ],
+      "quiz": {
+        "q": "Why did the Netherlands ban most fireworks?",
+        "options": [
+          "To protect the tourism industry",
+          "To reduce injuries, fires and attacks on emergency workers",
+          "Because Germany asked it to"
+        ],
+        "answer": 1
+      },
+      "react": "Should private fireworks be banned in France too? Give your arguments."
+    },
+    {
+      "id": "2026-12-30-5",
+      "theme": "societe",
+      "title": "France thanks Emily in Paris",
+      "text": "When the Netflix series Emily in Paris started in twenty twenty, many French viewers laughed at it. It showed a cliché version of Paris, seen through the eyes of a young American woman. Six seasons later, the French government is saying thank you.\n\nThe foreign ministry announced that the show brought nearly thirty-six million euros of production spending to France, for seasons two and three alone. The real total is probably much higher. The series has also become a tool of soft power: fans from all over the world visit its filming locations, such as a bakery in the Latin Quarter. Even Brigitte Macron made an appearance as herself.\n\nThe final season came out on Christmas Eve. The lead actress, Lily Collins, received the City of Paris's highest honour, and the mayor declared that \"you are not born Parisian, you become one\". A good example of how culture can serve a country's image and economy.",
+      "sources": [
+        [
+          "Euronews, 29 Dec 2026",
+          "https://www.euronews.com/2026/12/29/french-government-thanks-emily-in-paris-for-36-million-in-production-spending"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a cliché",
+          "fr": "un cliché, un stéréotype"
+        },
+        {
+          "en": "soft power",
+          "fr": "l'influence culturelle (soft power)"
+        },
+        {
+          "en": "a filming location",
+          "fr": "un lieu de tournage"
+        },
+        {
+          "en": "spending",
+          "fr": "les dépenses"
+        }
+      ],
+      "quiz": {
+        "q": "How much production spending did seasons two and three bring to France?",
+        "options": [
+          "Nearly thirty-six million euros",
+          "Six million euros",
+          "Three hundred million euros"
+        ],
+        "answer": 0
+      },
+      "react": "Do clichés in films and series help or harm a country's image?"
+    }
+  ]
+}
