@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-31",
+  "title": "Guterres, weights and robot IDs",
+  "intro": "Good morning, and welcome to your English news briefing for Thursday the thirty-first of December, the last day of the year. Five stories today: the climate legacy of the UN's outgoing chief, why lifting weights may help against depression, an Oxford AI that spots heart risks early, China's plan to give every robot an ID number, and suspicious bets placed before the American attack on Cuba.",
+  "outro": "That's all for this year. Pick one story and give your opinion out loud for one minute. Happy New Year, and see you tomorrow.",
+  "items": [
+    {
+      "id": "2026-12-31-1",
+      "theme": "climat",
+      "title": "The climate legacy of the UN's outgoing chief",
+      "text": "António Guterres has led the United Nations since two thousand and seventeen, and he is now leaving office. Ash Murphy, a lecturer in international law at Manchester Metropolitan University, has looked back at his record on climate change. His verdict is mixed.\n\nGuterres took office just fifty-eight days after the Paris Agreement came into force. But that deal lets each country set its own targets, so the Secretary-General could only push, not order. At the latest climate summit, COP thirty-one in Turkey, he accused fossil fuel interests of making profits while the planet suffers. Yet the world is still heading well past the limit of one point five degrees.\n\nHis power was also blocked by the Security Council, where three of the five permanent members are now seen as climate sceptics. Murphy concludes that Guterres did not cut emissions, but he kept the crisis on the agenda and dared to name those responsible.",
+      "sources": [
+        [
+          "The Conversation, 30 Dec 2026",
+          "https://theconversation.com/the-brutal-truth-the-climate-legacy-of-antonio-guterres-the-uns-outgoing-secretary-general-296726"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "outgoing",
+          "fr": "sortant (qui quitte ses fonctions)"
+        },
+        {
+          "en": "a legacy",
+          "fr": "un héritage, un bilan"
+        },
+        {
+          "en": "emissions",
+          "fr": "les émissions (de gaz à effet de serre)"
+        },
+        {
+          "en": "to dare to",
+          "fr": "oser"
+        }
+      ],
+      "quiz": {
+        "q": "Why was Guterres's power limited under the Paris Agreement?",
+        "options": [
+          "Because each country sets its own targets",
+          "Because the UN has no budget",
+          "Because Turkey refused to sign it"
+        ],
+        "answer": 0
+      },
+      "react": "Can international organisations like the UN really make countries fight climate change?"
+    },
+    {
+      "id": "2026-12-31-2",
+      "theme": "espace",
+      "title": "Lifting weights against depression",
+      "text": "When we think of exercise for mental health, we usually picture running or cycling. But a new analysis from the University of Limerick in Ireland suggests that lifting weights may work even better. Darragh O'Sullivan and his colleagues combined the results of eighty clinical trials with more than six thousand participants.\n\nStrength training reduced symptoms of depression slightly more than other activities, including aerobic exercise. The effect was largest in people who already had a mental health condition. Short sessions of thirty minutes or less, or training at least four days a week, seemed to bring the biggest benefits. In a smaller group of studies, around half of the people who lifted weights recovered fully, compared with a third of the others.\n\nScientists are not yet sure why it works. Still, the author's message is clear: the best exercise is the one you enjoy and can keep doing, and anyone with lasting symptoms should seek professional help.",
+      "sources": [
+        [
+          "The Conversation, 30 Dec 2026",
+          "https://theconversation.com/lifting-weights-may-be-more-effective-than-aerobic-exercise-for-easing-depression-297553"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "strength training",
+          "fr": "la musculation"
+        },
+        {
+          "en": "a clinical trial",
+          "fr": "un essai clinique"
+        },
+        {
+          "en": "a symptom",
+          "fr": "un symptôme"
+        },
+        {
+          "en": "to seek help",
+          "fr": "demander de l'aide"
+        }
+      ],
+      "quiz": {
+        "q": "Which training sessions seemed to bring the biggest benefits?",
+        "options": [
+          "Long sessions once a week",
+          "Short sessions or training at least four days a week",
+          "Only sessions done in a gym with a coach"
+        ],
+        "answer": 1
+      },
+      "react": "Should doctors prescribe sport before medication for mental health problems?"
+    },
+    {
+      "id": "2026-12-31-3",
+      "theme": "uk",
+      "title": "An Oxford AI spots heart risks early",
+      "text": "Researchers at the University of Oxford have developed an artificial intelligence tool that could warn doctors about heart attacks years before they happen. It looks for tiny changes in the fat around the arteries of the heart. These changes reveal inflammation, but they are invisible to the human eye.\n\nOxford already had a similar tool, but it needed a special scan with a dye injected into the patient. The new model works on simple scans that hospitals already use to measure calcium in the arteries. The team studied scans from nineteen thousand one hundred and ten patients in Europe, the United States and Australia, and followed them for nearly seven years.\n\nSurprisingly, more than half of the serious heart problems happened in people with little or no calcium, who were thought to be safe. Earlier this month, the health watchdog NICE approved the older tool for use in England's National Health Service. More research is needed before the new one can screen healthy people.",
+      "sources": [
+        [
+          "Euronews, 30 Dec 2026",
+          "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "an artery",
+          "fr": "une artère"
+        },
+        {
+          "en": "a scan",
+          "fr": "un examen d'imagerie (scanner)"
+        },
+        {
+          "en": "a watchdog",
+          "fr": "un organisme de contrôle"
+        },
+        {
+          "en": "to screen",
+          "fr": "dépister"
+        }
+      ],
+      "quiz": {
+        "q": "What is new about the latest Oxford tool?",
+        "options": [
+          "It works on simple scans without injecting a dye",
+          "It replaces doctors completely",
+          "It only works on patients in Australia"
+        ],
+        "answer": 0
+      },
+      "react": "Would you trust an AI to tell you about your health risks?"
+    },
+    {
+      "id": "2026-12-31-4",
+      "theme": "tech",
+      "title": "China gives every robot an ID number",
+      "text": "In China, robots are about to get something like an identity card. The national market regulator has announced a standard that gives each robot a unique digital identity. It will come into force on the first of February twenty twenty-seven, and it covers factory robots as well as service robots.\n\nEach machine will receive a code of twenty characters showing its maker, its type and its serial number. The code must be stored inside the robot and also printed, for example as a QR code. The aim is to check safety, trace defects and decide who is responsible when something goes wrong. For now the system is voluntary, but the industry ministry wants to make it compulsory.\n\nThe move reflects China's dominance in robotics. According to the International Federation of Robotics, the country installed a record three hundred and fifty-four thousand industrial robots in twenty twenty-five, almost six in ten of all new robots worldwide.",
+      "sources": [
+        [
+          "Euronews, 30 Dec 2026",
+          "https://www.euronews.com/2026/12/30/china-wants-every-robot-to-have-its-own-digital-id-as-automation-accelerates"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a standard",
+          "fr": "une norme"
+        },
+        {
+          "en": "to trace a defect",
+          "fr": "retrouver l'origine d'un défaut"
+        },
+        {
+          "en": "compulsory",
+          "fr": "obligatoire"
+        },
+        {
+          "en": "dominance",
+          "fr": "la domination"
+        }
+      ],
+      "quiz": {
+        "q": "Why does China want robots to have digital IDs?",
+        "options": [
+          "To make robots cheaper",
+          "To check safety and decide who is responsible for problems",
+          "To let robots vote"
+        ],
+        "answer": 1
+      },
+      "react": "Should robots and AI systems be registered like cars?"
+    },
+    {
+      "id": "2026-12-31-5",
+      "theme": "usa",
+      "title": "Suspicious bets before the attack on Cuba",
+      "text": "Before the American military attack on Cuba on Monday, dozens of new accounts on Polymarket placed bets that it would happen. Polymarket is a prediction market, a website where people bet money on future events. Now experts wonder whether some gamblers had secret information.\n\nThe analytics firm BETINT found sixty-one accounts that bet about seventeen thousand dollars in total. Most of them placed their first bet within an hour of opening, and for many it was their only bet. One account bet five thousand dollars and made a profit of more than forty-six thousand. BETINT has not identified the owners, but it is calling for an investigation.\n\nThis is not the first case. Earlier this month, an American soldier was found guilty of fraud after winning more than four hundred thousand dollars on bets linked to the capture of Venezuela's president, an operation he took part in. Critics say these markets can reward people who leak state secrets.",
+      "sources": [
+        [
+          "Euronews, 30 Dec 2026",
+          "https://www.euronews.com/2026/12/30/prediction-market-bets-on-us-attack-on-cuba-draw-scrutiny-over-possible-leaks"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a bet / to bet",
+          "fr": "un pari / parier"
+        },
+        {
+          "en": "a gambler",
+          "fr": "un parieur, un joueur"
+        },
+        {
+          "en": "insider information",
+          "fr": "une information d'initié"
+        },
+        {
+          "en": "to leak",
+          "fr": "divulguer, faire fuiter"
+        }
+      ],
+      "quiz": {
+        "q": "Why are the Polymarket bets suspicious?",
+        "options": [
+          "They were placed by famous politicians",
+          "New accounts bet just before the attack, often only once",
+          "The bets were all lost"
+        ],
+        "answer": 1
+      },
+      "react": "Should it be legal to bet money on wars and political events?"
+    }
+  ]
+}
