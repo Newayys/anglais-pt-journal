@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "days": [
+  {
+   "date": "2026-12-31",
+   "title": "Guterres, weights and robot IDs",
+   "themes": [
+    "climat",
+    "espace",
+    "uk",
+    "tech",
+    "usa"
+   ],
+   "audio": "days/2026-12-31/journal.mp3",
+   "data": "days/2026-12-31/day.json",
+   "duration": 341,
+   "words": [
+    "days/2026-12-31/words/v_9f326c510401.mp3",
+    "days/2026-12-31/words/v_6553b74882dc.mp3",
+    "days/2026-12-31/words/v_c439c8c702b6.mp3",
+    "days/2026-12-31/words/v_af7f3ef759b9.mp3",
+    "days/2026-12-31/words/v_f6f81881cb7b.mp3",
+    "days/2026-12-31/words/v_82d0aa73fcb6.mp3",
+    "days/2026-12-31/words/v_10248bd9c3d8.mp3",
+    "days/2026-12-31/words/v_91363da5106e.mp3",
+    "days/2026-12-31/words/v_b8a399d8d252.mp3",
+    "days/2026-12-31/words/v_c66a1fd2d32b.mp3",
+    "days/2026-12-31/words/v_b6555ab93b44.mp3",
+    "days/2026-12-31/words/v_a35e746ddbf7.mp3",
+    "days/2026-12-31/words/v_ee7ee65c7218.mp3",
+    "days/2026-12-31/words/v_708a91a85930.mp3",
+    "days/2026-12-31/words/v_4805b263d1b6.mp3",
+    "days/2026-12-31/words/v_0e985666f073.mp3",
+    "days/2026-12-31/words/v_8d2948e9aaf7.mp3",
+    "days/2026-12-31/words/v_279fcfe056b6.mp3",
+    "days/2026-12-31/words/v_9bf6ac00334e.mp3",
+    "days/2026-12-31/words/v_27955c211f5b.mp3"
+   ]
+  },
   {
    "date": "2026-12-30",
    "title": "Phone snubbing, AI money and Emily in Paris",
