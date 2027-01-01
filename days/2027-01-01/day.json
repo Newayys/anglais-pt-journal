@@ -1,0 +1,208 @@
+{
+  "date": "2027-01-01",
+  "title": "Sponge cities, hackers and the first flight",
+  "intro": "Good morning, and Happy New Year! Welcome to your English news briefing for Friday the first of January, two thousand and twenty-seven. Five stories today: how European cities are adapting to extreme weather, a Dutch bank that stopped opening accounts because of hackers, reports that Donald Trump is considering new strikes on Iran, a new Covid variant spreading in Italy, and the debate over who really made the first powered flight.",
+  "outro": "That's all for the first edition of the year. Pick one story and give your opinion out loud for one minute. See you tomorrow.",
+  "items": [
+    {
+      "id": "2027-01-01-1",
+      "theme": "climat",
+      "title": "How European cities fight extreme weather",
+      "text": "Floods, fires and record heatwaves tested Europe in two thousand and twenty-six. According to Euronews, many cities are not waiting for national governments: they are adapting on their own.\n\nBarcelona is transforming twenty-two hectares of its seafront, planting more than two thousand seven hundred trees for shade and replacing concrete with greenery that absorbs rain. Paris cools about eight hundred and fifty buildings, including the Louvre, with an underground network that uses water from the Seine, and it needs far less electricity than ordinary air conditioning. Athens, where summer temperatures often pass forty degrees, has promised to plant five thousand trees a year. In London, a redesigned square can soak up more than a million litres of rainwater.\n\nMany of these projects follow the idea of the \"sponge city\", first developed in China: streets, squares and car parks become green, porous surfaces that let water sink into the ground instead of flooding homes.",
+      "sources": [
+        [
+          "Euronews, 31 Dec 2026",
+          "https://www.euronews.com/2026/12/31/sponge-cities-and-river-powered-cooling-how-5-european-cities-adapted-to-climate-change-in"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "to adapt to",
+          "fr": "s'adapter à"
+        },
+        {
+          "en": "a heatwave",
+          "fr": "une canicule"
+        },
+        {
+          "en": "porous",
+          "fr": "poreux, perméable"
+        },
+        {
+          "en": "to soak up",
+          "fr": "absorber"
+        }
+      ],
+      "quiz": {
+        "q": "What does Paris use to cool its buildings?",
+        "options": [
+          "Giant fans on rooftops",
+          "Water from the Seine in underground pipes",
+          "Ice imported from the Alps"
+        ],
+        "answer": 1
+      },
+      "react": "Should cities act on climate change without waiting for national governments?"
+    },
+    {
+      "id": "2027-01-01-2",
+      "theme": "tech",
+      "title": "Hackers force a Dutch bank to pause",
+      "text": "ASN Bank, a Dutch bank owned by the state, has temporarily stopped accepting applications for new accounts and insurance policies. The bank says it is a precaution against a persistent threat of cybercrime, mainly attempts to gain illegal access to its systems. It insists there is no evidence that hackers have got in, and existing customers can use their accounts normally.\n\nThe decision follows a warning from Dutch cybersecurity authorities earlier in the week. They said criminals were increasingly targeting the online systems banks use to sign up new customers, as a way into their networks. Three other Dutch banks also limited some online services as a precaution, and an Italian banking technology company suspended its services over New Year after a cyberattack.\n\nIn December, the European Central Bank warned that banks depend heavily on outside technology providers, which are linked to about forty per cent of major incidents. Experts also fear that artificial intelligence could make it easier for hackers to find weaknesses.",
+      "sources": [
+        [
+          "Euronews, 31 Dec 2026",
+          "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a precaution",
+          "fr": "une mesure de précaution"
+        },
+        {
+          "en": "a threat",
+          "fr": "une menace"
+        },
+        {
+          "en": "to sign up",
+          "fr": "s'inscrire, inscrire"
+        },
+        {
+          "en": "a weakness",
+          "fr": "une faille, un point faible"
+        }
+      ],
+      "quiz": {
+        "q": "Who can still use ASN Bank normally?",
+        "options": [
+          "Nobody",
+          "Only new customers",
+          "Existing customers"
+        ],
+        "answer": 2
+      },
+      "react": "Do you trust online banking, or are you worried about cyberattacks?"
+    },
+    {
+      "id": "2027-01-01-3",
+      "theme": "usa",
+      "title": "Is Trump planning new strikes on Iran?",
+      "text": "Two American news outlets, The New York Times and Axios, reported on Wednesday that President Donald Trump is considering new military strikes on Iran. According to the Times, he met his national security team at Mar-a-Lago, his home in Florida. An unnamed official told Axios that the president wants to push Iran back to the negotiating table, but has not made a decision yet.\n\nMajor fighting between the two countries has been paused for several months, but tension remains high. Washington is frustrated by Iranian attacks in the Strait of Hormuz, a key route for oil tankers, where a drone attack on a ship killed an Indian sailor on Monday, according to Indian officials.\n\nThe reports come just days after Trump ordered airstrikes on a naval shipyard in Havana, claiming that Cuba was building drones that threatened the United States, possibly with Iranian technology. The White House did not immediately comment.",
+      "sources": [
+        [
+          "Euronews, 31 Dec 2026",
+          "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a strike (military)",
+          "fr": "une frappe"
+        },
+        {
+          "en": "to consider",
+          "fr": "envisager"
+        },
+        {
+          "en": "the negotiating table",
+          "fr": "la table des négociations"
+        },
+        {
+          "en": "a shipyard",
+          "fr": "un chantier naval"
+        }
+      ],
+      "quiz": {
+        "q": "According to Axios, why might Trump strike Iran?",
+        "options": [
+          "To push Iran back into negotiations",
+          "To win an election",
+          "To protect American oil companies in Cuba"
+        ],
+        "answer": 0
+      },
+      "react": "Can military strikes really force a country to negotiate?"
+    },
+    {
+      "id": "2027-01-01-4",
+      "theme": "societe",
+      "title": "A Covid variant spreads faster than flu in Italy",
+      "text": "In Italy, a new variant of the Covid virus, called PJ point two point one and nicknamed \"Perijove\", is now causing more estimated cases than seasonal flu. According to Italy's national health institute, it has caused about nine hundred and thirty thousand cases, compared with about eight hundred and ninety-one thousand for the flu.\n\nPreliminary data for December suggest the variant makes up sixty-eight per cent of the virus samples that were analysed, but the institute warns that few samples are available, so the figure should be read with caution. The total number of respiratory infections actually fell slightly in the last week of the year, probably because schools were closed for the holidays.\n\nHowever, experts are still concerned. Visits to emergency departments are rising, and many infections affect older people. Flu is also gaining ground, and Italy is urging high-risk groups, including everyone over sixty, to get vaccinated against both Covid and influenza.",
+      "sources": [
+        [
+          "Euronews, 31 Dec 2026",
+          "https://www.euronews.com/2026/12/31/italys-perijove-covid-variant-more-frequent-than-seasonal-flu-data-show"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a variant",
+          "fr": "un variant"
+        },
+        {
+          "en": "seasonal flu",
+          "fr": "la grippe saisonnière"
+        },
+        {
+          "en": "with caution",
+          "fr": "avec prudence"
+        },
+        {
+          "en": "high-risk groups",
+          "fr": "les personnes à risque"
+        }
+      ],
+      "quiz": {
+        "q": "Why did respiratory infections fall slightly at the end of the year?",
+        "options": [
+          "Because of a new vaccine",
+          "Probably because schools were closed",
+          "Because the weather got warmer"
+        ],
+        "answer": 1
+      },
+      "react": "Should vaccination against flu and Covid be compulsory for older people?"
+    },
+    {
+      "id": "2027-01-01-5",
+      "theme": "espace",
+      "title": "Who really made the first powered flight?",
+      "text": "Most of the world says the Wright brothers made the first powered flight, in North Carolina in nineteen oh three. But many Brazilians give the credit to Alberto Santos-Dumont, and in July, President Lula even said the United States had \"stolen\" the invention of the aeroplane. In The Conversation, Marco Chan, a former airline pilot who teaches aviation at Kingston University, explains the debate.\n\nSantos-Dumont flew his aircraft, the fourteen-bis, in Paris in nineteen oh six, taking off on its own wheels, in public, in front of official observers. The Wrights, by contrast, had only five local witnesses, used a wooden rail, took off into a strong wind, and then kept their design secret for years.\n\nYet Chan concludes that the Wrights were first. A glider could not have stayed in the air for fifty-nine seconds, so their engine really worked. Above all, they could control and turn their plane, while the fourteen-bis only flew in straight lines.",
+      "sources": [
+        [
+          "The Conversation, 31 Dec 2026",
+          "https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "to give the credit to",
+          "fr": "attribuer le mérite à"
+        },
+        {
+          "en": "a witness",
+          "fr": "un témoin"
+        },
+        {
+          "en": "to take off",
+          "fr": "décoller"
+        },
+        {
+          "en": "a glider",
+          "fr": "un planeur"
+        }
+      ],
+      "quiz": {
+        "q": "What was the main advantage of the Wright brothers' plane, according to Chan?",
+        "options": [
+          "It was faster",
+          "It took off from wheels",
+          "It could be controlled and turned"
+        ],
+        "answer": 2
+      },
+      "react": "Does it matter who invented something first, or only who made it useful?"
+    }
+  ]
+}
