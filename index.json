@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "days": [
+  {
+   "date": "2027-01-01",
+   "title": "Sponge cities, hackers and the first flight",
+   "themes": [
+    "climat",
+    "tech",
+    "usa",
+    "societe",
+    "espace"
+   ],
+   "audio": "days/2027-01-01/journal.mp3",
+   "data": "days/2027-01-01/day.json",
+   "duration": 351,
+   "words": [
+    "days/2027-01-01/words/v_3a9cd364a3cf.mp3",
+    "days/2027-01-01/words/v_cae55bd316e9.mp3",
+    "days/2027-01-01/words/v_fc07bbfc6b28.mp3",
+    "days/2027-01-01/words/v_e9b612ba29f7.mp3",
+    "days/2027-01-01/words/v_2e0a95e1656e.mp3",
+    "days/2027-01-01/words/v_e5e15faa1592.mp3",
+    "days/2027-01-01/words/v_388c22b783a1.mp3",
+    "days/2027-01-01/words/v_5479698b7edc.mp3",
+    "days/2027-01-01/words/v_f69a58b1e65e.mp3",
+    "days/2027-01-01/words/v_9f0f5b402085.mp3",
+    "days/2027-01-01/words/v_9701c01c0687.mp3",
+    "days/2027-01-01/words/v_cfbf5b8b4d74.mp3",
+    "days/2027-01-01/words/v_3c5d63131499.mp3",
+    "days/2027-01-01/words/v_dca76009b534.mp3",
+    "days/2027-01-01/words/v_e4837e882eaf.mp3",
+    "days/2027-01-01/words/v_ddc621dc9d52.mp3",
+    "days/2027-01-01/words/v_09a9c47105d1.mp3",
+    "days/2027-01-01/words/v_b590c9d57e92.mp3",
+    "days/2027-01-01/words/v_551fcf435d50.mp3",
+    "days/2027-01-01/words/v_a348ad3de678.mp3"
+   ]
+  },
   {
    "date": "2026-12-31",
    "title": "Guterres, weights and robot IDs",
