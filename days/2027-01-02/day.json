@@ -1,0 +1,208 @@
+{
+  "date": "2027-01-02",
+  "title": "Strikes on Iran, a smoke-free generation and a fifth force",
+  "intro": "Good morning! Welcome to your English news briefing for Saturday the second of January, two thousand and twenty-seven. Five stories today: American and Israeli strikes on Iran, the British law creating a smoke-free generation, German scientists computing with light, the end of Russian gas imports in Europe, and a possible fifth force of nature.",
+  "outro": "That's all for today. Choose one story and give your opinion out loud for one minute. See you tomorrow.",
+  "items": [
+    {
+      "id": "2027-01-02-1",
+      "theme": "usa",
+      "title": "The US and Israel strike Iran",
+      "text": "Early on Saturday, the second of January, the United States and Israel launched a large wave of strikes across Iran. Explosions were reported in several cities, including the capital, Tehran, and Mashhad, the country's second-largest city. Iranian state television also reported a blast in Isfahan, a province that hosts major nuclear sites.\n\nDonald Trump announced the attack on social media, describing a missile, air and drone operation, and insisted that Iran would never have a nuclear weapon. He warned Tehran not to retaliate against energy facilities in the region. Israel's army called the joint operation \"True Alliance\" and said its goals were to damage Iran's nuclear programme and weaken the regime.\n\nIn Israel, sirens sounded across the country and people received alerts on their phones warning of possible missile fire. The key question now is how Iran will respond, and whether the conflict will spread further in the Middle East.",
+      "sources": [
+        [
+          "Euronews, 2 Jan 2027",
+          "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "a strike",
+          "fr": "une frappe"
+        },
+        {
+          "en": "to retaliate",
+          "fr": "riposter, exercer des représailles"
+        },
+        {
+          "en": "to weaken",
+          "fr": "affaiblir"
+        },
+        {
+          "en": "a nuclear weapon",
+          "fr": "une arme nucléaire"
+        }
+      ],
+      "quiz": {
+        "q": "What did Israel's army say was one goal of the operation?",
+        "options": [
+          "To occupy Tehran",
+          "To damage Iran's nuclear programme",
+          "To protect oil tankers in the Gulf"
+        ],
+        "answer": 1
+      },
+      "react": "Can military strikes stop a country from building a nuclear weapon, or do they make things worse?"
+    },
+    {
+      "id": "2027-01-02-2",
+      "theme": "uk",
+      "title": "A smoke-free generation in the UK",
+      "text": "Since the first of January, it has been illegal in the United Kingdom to sell cigarettes or tobacco to anyone born on or after the first of January two thousand and nine. In practice, the ban rises by one year every year, so these young people will never be able to buy tobacco legally. The law also covers rolling tobacco and cigarette papers, but smoking itself is not punished. Shops that break the rule face a fine of two hundred pounds.\n\nEngland's chief medical officer, Chris Whitty, called it the start of a \"smoke-free generation\". About four point nine million adults still smoke in the UK, and smoking-related illness kills around seventy-five thousand people a year.\n\nThe UK is the first country in Europe to adopt such a measure, and the second in the world after the Maldives. Critics fear it could push some smokers towards contraband or counterfeit cigarettes.",
+      "sources": [
+        [
+          "Euronews, 1 Jan 2027",
+          "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "to come into force",
+          "fr": "entrer en vigueur"
+        },
+        {
+          "en": "a ban",
+          "fr": "une interdiction"
+        },
+        {
+          "en": "a fine",
+          "fr": "une amende"
+        },
+        {
+          "en": "counterfeit",
+          "fr": "contrefait"
+        }
+      ],
+      "quiz": {
+        "q": "Who is affected by the new UK law?",
+        "options": [
+          "Everyone under twenty-five",
+          "Anyone born on or after the first of January two thousand and nine",
+          "Only people who smoke in public places"
+        ],
+        "answer": 1
+      },
+      "react": "Should France copy the British idea of a generation that can never buy tobacco?"
+    },
+    {
+      "id": "2027-01-02-3",
+      "theme": "tech",
+      "title": "Computing with light to save energy",
+      "text": "Artificial intelligence uses huge amounts of electricity. According to the Max Planck Institute, training one cutting-edge AI model can consume as much power as about one hundred thousand German households in a year. The International Energy Agency expects data centres' electricity use to almost double between two thousand and twenty-five and twenty-thirty.\n\nGerman scientists think light could help. In December, the Max Planck Institute for the Science of Light, in Erlangen, launched a new centre dedicated to light-based AI. In photonic chips, beams of light carry information and perform calculations: the brightness of a signal can represent a number, and different colours of light can run calculations at the same time.\n\nAt Heidelberg University, researchers have already built experimental chips that can recognise images. The next challenge is to scale them up for large language models. Light still needs electricity, so the future may lie in hybrid chips.",
+      "sources": [
+        [
+          "Euronews, 1 Jan 2027",
+          "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "cutting-edge",
+          "fr": "de pointe"
+        },
+        {
+          "en": "a data centre",
+          "fr": "un centre de données"
+        },
+        {
+          "en": "to scale up",
+          "fr": "passer à grande échelle"
+        },
+        {
+          "en": "a household",
+          "fr": "un foyer, un ménage"
+        }
+      ],
+      "quiz": {
+        "q": "In a photonic chip, what carries the information?",
+        "options": [
+          "Sound waves",
+          "Light",
+          "Magnets"
+        ],
+        "answer": 1
+      },
+      "react": "Should AI companies be forced to limit how much energy they use?"
+    },
+    {
+      "id": "2027-01-02-4",
+      "theme": "climat",
+      "title": "Europe stops buying Russian LNG",
+      "text": "On the first of January, the European Union's ban on imports of Russian liquefied natural gas, or LNG, came fully into force. It ends a trade that had continued for almost five years after Russia's invasion of Ukraine. In twenty twenty-five, Russia still supplied about fourteen per cent of the EU's LNG imports.\n\nWho will fill the gap? Mainly the United States, which already provided fifty-eight per cent of Europe's LNG imports last year. Analysts expect Asian buyers, especially China, to take much of the Russian gas instead.\n\nHowever, consumers should not expect lower energy bills. Europe's gas storage is at record lows, and the war with Iran has disrupted the Strait of Hormuz, a route for about a fifth of the world's oil and gas. Some countries, such as Hungary and Slovakia, still receive Russian pipeline gas, which must be phased out by September.",
+      "sources": [
+        [
+          "Euronews, 1 Jan 2027",
+          "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "liquefied natural gas",
+          "fr": "gaz naturel liquéfié (GNL)"
+        },
+        {
+          "en": "to fill the gap",
+          "fr": "combler le manque"
+        },
+        {
+          "en": "an energy bill",
+          "fr": "une facture d'énergie"
+        },
+        {
+          "en": "to phase out",
+          "fr": "supprimer progressivement"
+        }
+      ],
+      "quiz": {
+        "q": "Which country was Europe's biggest LNG supplier in twenty twenty-five?",
+        "options": [
+          "Russia",
+          "Qatar",
+          "The United States"
+        ],
+        "answer": 2
+      },
+      "react": "Is it a good idea for Europe to depend so much on American gas?"
+    },
+    {
+      "id": "2027-01-02-5",
+      "theme": "espace",
+      "title": "A fifth force of nature?",
+      "text": "Physicists know four fundamental forces: gravity, electromagnetism, and the strong and weak nuclear forces. But an Italian researcher now suggests there might be a fifth one.\n\nThe clue comes from LUX-ZEPLIN, an experiment buried about one and a half kilometres underground in South Dakota. It uses ten tonnes of ultra-pure liquid xenon to hunt for dark matter, the invisible substance thought to make up about eighty-five per cent of all matter. In September, it recorded a single event that carried more energy than standard theories predict.\n\nIn a study published in Physical Review D, Mattia Di Mauro, of Italy's National Institute for Nuclear Physics, proposes that dark matter interacts with ordinary matter through a new force carried by an unknown particle. Scientists remain cautious: one event could simply be a statistical accident. More data, and searches at CERN, should tell.",
+      "sources": [
+        [
+          "Euronews, 1 Jan 2027",
+          "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+        ]
+      ],
+      "vocab": [
+        {
+          "en": "dark matter",
+          "fr": "la matière noire"
+        },
+        {
+          "en": "a clue",
+          "fr": "un indice"
+        },
+        {
+          "en": "cautious",
+          "fr": "prudent"
+        },
+        {
+          "en": "underground",
+          "fr": "souterrain, sous terre"
+        }
+      ],
+      "quiz": {
+        "q": "How many unusual events did the LUX-ZEPLIN experiment record?",
+        "options": [
+          "One",
+          "Eighty-five",
+          "Ten thousand"
+        ],
+        "answer": 0
+      },
+      "react": "Should governments spend billions on research that may never have practical uses?"
+    }
+  ]
+}
