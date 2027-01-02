@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "title": "Strikes on Iran, a smoke-free generation and a fifth force",
+   "themes": [
+    "usa",
+    "uk",
+    "tech",
+    "climat",
+    "espace"
+   ],
+   "audio": "days/2027-01-02/journal.mp3",
+   "data": "days/2027-01-02/day.json",
+   "duration": 333,
+   "words": [
+    "days/2027-01-02/words/v_55a8d81a56aa.mp3",
+    "days/2027-01-02/words/v_ccc18eaa36f7.mp3",
+    "days/2027-01-02/words/v_5b29183b8ab5.mp3",
+    "days/2027-01-02/words/v_865f18af1e6f.mp3",
+    "days/2027-01-02/words/v_fc7753a146cd.mp3",
+    "days/2027-01-02/words/v_0956585e4b5f.mp3",
+    "days/2027-01-02/words/v_2e0a95e1656e.mp3",
+    "days/2027-01-02/words/v_6f5cbd2ed16d.mp3",
+    "days/2027-01-02/words/v_d6efe0c49af1.mp3",
+    "days/2027-01-02/words/v_f5379fbcab12.mp3",
+    "days/2027-01-02/words/v_9af98642dac4.mp3",
+    "days/2027-01-02/words/v_7222d6f1d0ef.mp3",
+    "days/2027-01-02/words/v_a80e12339bc3.mp3",
+    "days/2027-01-02/words/v_25f8ba22e002.mp3",
+    "days/2027-01-02/words/v_4fb884a1e5e2.mp3",
+    "days/2027-01-02/words/v_af288724daa3.mp3",
+    "days/2027-01-02/words/v_281fa9d24686.mp3",
+    "days/2027-01-02/words/v_7e27869091d4.mp3",
+    "days/2027-01-02/words/v_3efc597d5bb3.mp3",
+    "days/2027-01-02/words/v_105b8a8cee2f.mp3"
+   ]
+  },
   {
    "date": "2027-01-01",
    "title": "Sponge cities, hackers and the first flight",
